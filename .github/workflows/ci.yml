@@ -1,0 +1,46 @@
+name: CI
+
+# Pushes to main and every pull request (a branch with a pull request is checked once, by pull_request, not
+# twice): the same Makefile targets as locally (`RUN=` drops the Docker wrapper). No secrets
+# are needed: the debug build is signed with the throwaway debug key. Releases are built by release.yml.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: android-actions/setup-android@v4
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Test and lint
+        run: make check RUN=
+
+      - name: Check encrypted files against the real age tool
+        run: |
+          sudo apt-get update && sudo apt-get install -y --no-install-recommends age
+          make age-interop RUN=
+
+      - name: Release build without signing (R8 and resource shrinking)
+        run: make release-check RUN=
+
+      - name: Build debug APK
+        run: make debug RUN=

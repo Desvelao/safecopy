@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common actions -->
+    <string name="action_back">Zurück</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_ok">OK</string>
+    <string name="action_save">Speichern</string>
+    <string name="action_add">Hinzufügen</string>
+    <string name="action_up">Einen Ordner nach oben</string>
+    <string name="action_finish">Fertig</string>
+    <string name="action_not_now">Jetzt nicht</string>
+    <string name="locked">Gesperrt</string>
+
+    <!-- Home -->
+    <string name="status_never">Noch keine Sicherung</string>
+    <string name="status_green">Ihr Telefon ist gesichert · letzte Sicherung %1$s</string>
+    <string name="status_amber">Zeit für eine Sicherung · letzte %1$s</string>
+    <string name="status_red">Ihr Telefon braucht eine Sicherung · letzte %1$s</string>
+    <string name="ago_today">heute</string>
+    <string name="ago_yesterday">gestern</string>
+    <plurals name="ago_days">
+        <item quantity="one">vor %d Tag</item>
+        <item quantity="other">vor %d Tagen</item>
+    </plurals>
+    <string name="settings_locked_cd">Einstellungen (gesperrt)</string>
+    <string name="step_plug_in">USB-Stick einstecken</string>
+    <string name="step_plug_in_done_free">Erledigt · %1$s frei</string>
+    <string name="step_done">Erledigt</string>
+    <string name="step_plug_in_waiting">Noch nicht eingesteckt</string>
+    <string name="step_plug_in_not_yours">Das ist nicht Ihr Sicherungs-Stick</string>
+    <string name="step_press">Grünen Knopf drücken</string>
+    <string name="step_state_done">Erledigt</string>
+    <string name="step_state_now">Jetzt tun</string>
+    <string name="step_state_later">Später</string>
+    <string name="step_state_problem">Braucht Aufmerksamkeit</string>
+    <string name="step_wait">Auf den grünen Haken warten</string>
+    <string name="backup_now">Jetzt sichern</string>
+    <string name="backup_continue">Sicherung fortsetzen</string>
+    <string name="estimate_line">Etwa %1$s · %2$s</string>
+    <string name="estimate_line_quick">Weniger als eine Minute · %1$s</string>
+    <string name="estimate_checking">Neues wird gesucht…</string>
+    <string name="estimate_ready">Bereit, wenn Sie es sind</string>
+    <string name="estimate_nothing_new">Alles ist schon auf dem Stick</string>
+    <string name="estimate_plug_in">Stecken Sie den USB-Stick ein, um zu beginnen</string>
+    <plurals name="new_files">
+        <item quantity="one">%d neue Datei</item>
+        <item quantity="other">%d neue Dateien</item>
+    </plurals>
+    <plurals name="backups_count">
+        <item quantity="one">%d Sicherung</item>
+        <item quantity="other">%d Sicherungen</item>
+    </plurals>
+    <string name="reminder_tile">Erinnerung</string>
+    <string name="reminder_off">Aus</string>
+    <string name="reminder_every_day_name">Jeden %1$s</string>
+    <string name="reminder_every_weeks_on">Alle %1$d Wochen, %2$s</string>
+    <string name="drive_missing_title">Sicherungs-Stick einstecken</string>
+    <string name="drive_missing_text">Der USB-Stick ist nicht eingesteckt. Stecken Sie ihn ein, warten Sie kurz und drücken Sie den Knopf noch einmal.</string>
+    <string name="drive_not_yours_title">Das ist nicht Ihr Sicherungs-Stick</string>
+    <string name="drive_not_yours_text">Stecken Sie Ihren eigenen Sicherungs-Stick ein. Um stattdessen diesen Stick zu verwenden, fragen Sie Ihre Vertrauensperson.</string>
+    <string name="drive_use_this">Stattdessen diesen Stick verwenden</string>
+    <string name="issue_space_title">Der Stick ist voll</string>
+    <string name="issue_space">Die Sicherung braucht %1$s, aber auf dem Stick sind nur %2$s frei. Bitten Sie Ihre Vertrauensperson um einen größeren Stick.</string>
+    <string name="issue_battery_title">Der Akku ist zu schwach</string>
+    <string name="issue_battery_block">Der Akku ist bei %1$d %%. Schließen Sie das Ladegerät an und versuchen Sie es erneut.</string>
+    <string name="issue_battery_warn">Der Akku ist bei %1$d %%. Am besten schließen Sie das Ladegerät an.</string>
+    <plurals name="issue_too_large">
+        <item quantity="one">%1$d Video ist zu groß für diesen Stick und wurde ausgelassen (%2$s). Ihre Vertrauensperson kann den Stick als exFAT formatieren, um das zu beheben.</item>
+        <item quantity="other">%1$d Videos sind zu groß für diesen Stick und wurden ausgelassen (%2$s). Ihre Vertrauensperson kann den Stick als exFAT formatieren, um das zu beheben.</item>
+    </plurals>
+    <string name="plugin_title">Ihr Sicherungs-Stick ist eingesteckt</string>
+    <string name="plugin_text">Jetzt sichern?</string>
+
+    <!-- Backing up -->
+    <string name="progress_title">Sicherung läuft…</string>
+    <string name="progress_preparing">Wird vorbereitet…</string>
+    <string name="progress_subtitle">Lassen Sie den Stick eingesteckt</string>
+    <string name="progress_scanning">Neue Fotos und Dateien werden gesucht</string>
+    <plurals name="progress_files">
+        <item quantity="one">%1$s von %2$s Datei</item>
+        <item quantity="other">%1$s von %2$s Dateien</item>
+    </plurals>
+    <string name="progress_percent_cd">%1$d Prozent kopiert</string>
+    <string name="progress_time_left">Noch etwa %1$s</string>
+    <string name="progress_time_left_quick">Noch weniger als eine Minute</string>
+    <string name="progress_estimating">Restzeit wird berechnet…</string>
+    <string name="progress_copying">%1$s wird kopiert</string>
+    <string name="progress_details">%1$s von %2$s · %3$d schon auf dem Stick</string>
+    <string name="progress_stop">Vorerst anhalten</string>
+    <string name="progress_stop_note">Anhalten ist sicher. Beim nächsten Mal geht es hier weiter.</string>
+    <string name="duration_under_minute">weniger als eine Minute</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d Minute</item>
+        <item quantity="other">%d Minuten</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d Stunde</item>
+        <item quantity="other">%d Stunden</item>
+    </plurals>
+
+    <!-- Done -->
+    <string name="done_title">Fertig!</string>
+    <string name="done_text">Ihr Telefon ist sicher gesichert.</string>
+    <string name="done_partial_title">Fast fertig</string>
+    <string name="done_stopped_title">Sicherung angehalten</string>
+    <string name="done_stopped_text">Beim nächsten Mal geht es hier weiter.</string>
+    <string name="paused_time_limit_text">Android lässt einen Kopiervorgang nur einige Stunden am Tag laufen. Nichts bisher Kopiertes geht verloren: Drücken Sie den Knopf später noch einmal.</string>
+    <string name="done_lost_title">Der Stick wurde abgezogen</string>
+    <string name="done_lost_text">Stecken Sie ihn wieder ein und drücken Sie den Knopf. Es geht dort weiter, wo es aufgehört hat.</string>
+    <string name="done_failed_title">Etwas ist schiefgegangen</string>
+    <string name="done_failed_text">Nichts ist verloren. Versuchen Sie es erneut oder fragen Sie Ihre Vertrauensperson.</string>
+    <string name="done_copied">Neue Dateien kopiert</string>
+    <string name="done_problems">Probleme</string>
+    <string name="done_problems_none">Keine</string>
+    <string name="done_took">Dauer</string>
+    <string name="done_eject">Werfen Sie den USB-Stick aus, ziehen Sie ihn ab und bewahren Sie ihn an einem sicheren Ort auf.</string>
+    <string name="done_eject_how">Stick auswerfen</string>
+
+    <!-- History -->
+    <string name="history_title">Verlauf</string>
+    <string name="history_title_long">Frühere Sicherungen</string>
+    <plurals name="history_on_drive">
+        <item quantity="one">%d Datei ist auf Ihrem Stick</item>
+        <item quantity="other">%d Dateien sind auf Ihrem Stick</item>
+    </plurals>
+    <string name="history_subtitle_unknown">Alle Sicherungen, die Sie gemacht haben</string>
+    <string name="history_empty">Noch keine Sicherungen. Drücken Sie den grünen Knopf auf dem Hauptbildschirm, um die erste zu machen.</string>
+    <string name="history_row_ok">%1$s · %2$s</string>
+    <plurals name="history_row_partial">
+        <item quantity="one">%1$s · %2$s konnte nicht kopiert werden</item>
+        <item quantity="other">%1$s · %2$s konnten nicht kopiert werden</item>
+    </plurals>
+    <string name="history_row_stopped">Angehalten nach %1$s.</string>
+    <string name="history_row_lost">Gestoppt: Der Stick wurde nach %1$s abgezogen.</string>
+    <string name="history_row_interrupted">Gestoppt: Das Telefon wurde neu gestartet oder die App wurde geschlossen.</string>
+    <string name="history_finished_later">Die nächste Sicherung hat es zu Ende gebracht.</string>
+    <string name="history_row_failed">Nicht fertig geworden. Nichts ist verloren.</string>
+    <string name="date_today">Heute, %1$s</string>
+    <string name="date_yesterday">Gestern, %1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_section_appearance">Darstellung</string>
+    <string name="settings_section_save">Was gesichert wird</string>
+    <string name="settings_section_drives">Sticks</string>
+    <string name="drives_section_mine">Ihre Sticks</string>
+    <string name="drives_section_files">Ihre Dateien</string>
+    <string name="drives_summary_both">Stick A und B</string>
+    <string name="settings_section_safety">Sicherheit</string>
+    <string name="settings_section_reminders">Erinnerungen</string>
+    <string name="settings_notify_off_title">Benachrichtigungen sind aus</string>
+    <string name="settings_notify_off_text">Erinnerungen und Ergebnisse der Sicherungen können erst erscheinen, wenn Benachrichtigungen für diese App eingeschaltet sind.</string>
+    <string name="settings_notify_off_action">Benachrichtigungen einschalten</string>
+    <string name="settings_section_space">Speicherplatz auf dem Telefon</string>
+    <string name="settings_section_pin">PIN der Vertrauensperson</string>
+    <string name="settings_text_size">Schriftgröße</string>
+    <string name="text_normal">Normal</string>
+    <string name="text_large">Groß</string>
+    <string name="settings_reminder_day">Tag der Erinnerung</string>
+    <string name="settings_sound">Ton, wenn fertig</string>
+    <string name="settings_section_theme">Design</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="settings_section_language">Sprache</string>
+    <string name="language_system">Systemsprache</string>
+    <string name="settings_folders">Zu sichernde Ordner</string>
+    <plurals name="folders_count">
+        <item quantity="one">%d Ordner</item>
+        <item quantity="other">%d Ordner</item>
+    </plurals>
+    <string name="settings_drive">Sicherungs-Stick</string>
+    <string name="settings_drive_none">Nicht gewählt</string>
+    <string name="settings_reminder">Erinnerung</string>
+    <string name="reminder_weekly">Jede Woche</string>
+    <string name="reminder_weeks">Alle %1$d Wochen</string>
+    <string name="settings_pin">PIN der Vertrauensperson</string>
+    <string name="settings_pin_on">An</string>
+    <string name="settings_pin_off">Nicht festgelegt</string>
+    <string name="settings_pin_remove">PIN der Vertrauensperson ausschalten</string>
+    <string name="settings_restore">Letzte funktionierende Einstellungen wiederherstellen</string>
+    <string name="settings_helper_note">Einstellungen mit Schloss hat Ihre Vertrauensperson eingerichtet. Fragen Sie sie, bevor Sie sie ändern.</string>
+    <string name="settings_helper_note_no_pin">Eine Vertrauensperson kann eine PIN festlegen, damit wichtige Einstellungen nicht aus Versehen geändert werden.</string>
+    <string name="settings_unlock">Mit PIN der Vertrauensperson entsperren</string>
+    <string name="settings_lock_now">Jetzt sperren</string>
+    <string name="settings_set_pin">PIN für die Vertrauensperson festlegen</string>
+    <string name="settings_version">%1$s v%2$s</string>
+    <plurals name="helper_mode_banner">
+        <item quantity="one">Modus Vertrauensperson · sperrt sich wieder in %d Minute</item>
+        <item quantity="other">Modus Vertrauensperson · sperrt sich wieder in %d Minuten</item>
+    </plurals>
+    <string name="pin_unlock_title">PIN der Vertrauensperson</string>
+    <string name="pin_unlock_text">Diese Einstellungen sind für Ihre Vertrauensperson. Geben Sie deren PIN ein, um sie zu ändern.</string>
+    <string name="pin_label">PIN</string>
+    <string name="pin_wrong">Diese PIN ist nicht richtig</string>
+    <plurals name="pin_wait">
+        <item quantity="one">Zu viele Versuche. Warten Sie %1$d Sekunde und versuchen Sie es dann erneut.</item>
+        <item quantity="other">Zu viele Versuche. Warten Sie %1$d Sekunden und versuchen Sie es dann erneut.</item>
+    </plurals>
+    <string name="pin_unlock">Entsperren</string>
+    <string name="pin_forgot">PIN vergessen?</string>
+    <string name="pin_set_title">PIN für die Vertrauensperson festlegen</string>
+    <string name="pin_set_text">4 bis 8 Ziffern. Nehmen Sie eine andere PIN als die der Bildschirmsperre und bewahren Sie sie nicht beim Telefon auf.</string>
+    <string name="pin_new">Neue PIN</string>
+    <string name="pin_again">Noch einmal eingeben</string>
+    <string name="pin_mismatch">Die beiden PINs sind verschieden</string>
+    <string name="pin_remove_text">Dann kann jeder die Ordner, den Stick und die Erinnerung ändern.</string>
+    <string name="pin_remove_confirm">Ausschalten</string>
+    <string name="restore_text">Die Ordner, der Stick und die Erinnerung werden wieder so eingestellt wie bei der letzten Sicherung, die funktioniert hat.</string>
+    <string name="restore_confirm">Wiederherstellen</string>
+    <string name="reset_title">App zurücksetzen?</string>
+    <string name="reset_text">Damit werden die PIN der Vertrauensperson und alle Einstellungen gelöscht, und die Einrichtung beginnt von vorn. Die Liste der früheren Sicherungen bleibt, und auf dem Stick wird nichts verändert.</string>
+    <string name="reset_confirm">Zurücksetzen</string>
+    <string name="msg_restored">Einstellungen wiederhergestellt</string>
+    <string name="msg_nothing_to_restore">Es gibt noch keine erfolgreiche Sicherung, aus der die Einstellungen wiederhergestellt werden können</string>
+    <string name="msg_drive_saved">Sicherungs-Stick gespeichert</string>
+    <string name="msg_drive_failed">Dieser Stick konnte nicht verwendet werden. Versuchen Sie es erneut oder wählen Sie einen anderen Ordner.</string>
+    <string name="msg_pin_set">PIN der Vertrauensperson festgelegt</string>
+    <string name="msg_pin_removed">PIN der Vertrauensperson ausgeschaltet</string>
+    <string name="msg_locked">Gesperrt: Bitten Sie zuerst Ihre Vertrauensperson, die Einstellungen zu entsperren</string>
+    <string name="about_title">Info</string>
+    <string name="about_version">Version %1$s (Build %2$d)</string>
+    <string name="about_no_browser">Kein Browser gefunden</string>
+    <string name="about_dedication">Mit ❤️ für Mama</string>
+
+    <!-- Folders -->
+    <string name="folders_title">Zu sichernde Ordner</string>
+    <string name="folders_subtitle">Automatisch gefunden. Entfernen Sie den Haken bei allem, was ausgelassen werden soll.</string>
+    <string name="folder_camera">Kamerafotos</string>
+    <string name="folder_pictures">Bilder</string>
+    <string name="folder_whatsapp">WhatsApp-Fotos und -Videos</string>
+    <string name="folder_whatsapp_business">WhatsApp-Business-Fotos und -Videos</string>
+    <string name="folder_downloads">Downloads</string>
+    <string name="folder_documents">Dokumente</string>
+    <string name="folder_movies">Videos</string>
+    <string name="folder_recordings">Aufnahmen</string>
+    <string name="folder_music">Musik</string>
+    <string name="folders_add">+ Weiteren Ordner hinzufügen</string>
+    <string name="folders_private_note">WhatsApp-Chats und private Daten anderer Apps können nicht gesichert werden. Ihre Fotos und Videos schon.</string>
+    <string name="folders_skip">Immer überspringen</string>
+    <string name="folders_add_rule">+ Regel hinzufügen</string>
+    <string name="folders_remove_rule">Regel %1$s entfernen</string>
+    <string name="folders_add_rule_title">Regel hinzufügen</string>
+    <string name="folders_add_rule_text">Ein Datei- oder Ordnername, der übersprungen wird. * steht für beliebigen Text, zum Beispiel *.tmp</string>
+    <string name="folders_save">Speichern und sperren</string>
+    <string name="folders_none_selected">Setzen Sie bei mindestens einem Ordner einen Haken.</string>
+    <string name="folders_leave_title">Änderungen speichern?</string>
+    <string name="folders_leave_text">Sie haben die Ordner oder die Regeln geändert. Vor dem Zurückgehen speichern?</string>
+    <string name="folders_leave_discard">Nicht speichern</string>
+    <string name="folders_browser_title">Ordner wählen</string>
+    <string name="folders_browser_empty">Hier gibt es keine Ordner</string>
+    <string name="folders_browser_loading">Wird gesucht…</string>
+    <string name="folders_browser_choose">Diesen Ordner wählen</string>
+
+    <!-- Setup -->
+    <string name="setup_step_of">Schritt %1$d von %2$d</string>
+    <string name="setup_welcome_title">Bewahren Sie Ihre Fotos sicher auf</string>
+    <string name="setup_welcome_text">Diese App kopiert die Fotos und Dateien Ihres Telefons auf einen USB-Stick. Sie löscht nie etwas. Die Einrichtung dauert zwei Minuten.</string>
+    <string name="setup_start">Los geht’s</string>
+    <string name="setup_files_title">Zugriff auf Ihre Dateien erlauben</string>
+    <string name="setup_files_text">Um Ihre Fotos und Dateien zu kopieren, braucht die App eine Erlaubnis. Schalten Sie auf dem nächsten Bildschirm den Schalter ein und kommen Sie dann zurück.</string>
+    <string name="setup_files_button">Zugriff erlauben</string>
+    <string name="setup_files_refused">Der Zugriff wurde nicht erlaubt, deshalb kann die App Ihre Dateien nicht kopieren. Öffnen Sie die Einstellungen der App, wählen Sie Berechtigungen und erlauben Sie Dateien (oder Speicher). Kommen Sie dann zurück.</string>
+    <string name="setup_files_open_settings">Einstellungen der App öffnen</string>
+    <string name="setup_drive_title">USB-Stick wählen</string>
+    <string name="setup_drive_text">Stecken Sie den USB-Stick ein und drücken Sie den Knopf. Auf dem nächsten Bildschirm: Öffnen Sie das Menü (☰), wählen Sie den USB-Stick, tippen Sie auf „Neuer Ordner“, nennen Sie ihn PhoneBackup und tippen Sie auf „Diesen Ordner verwenden“.</string>
+    <string name="setup_drive_button">USB-Stick wählen</string>
+    <string name="setup_drive_error">Dieser Stick konnte nicht verwendet werden. Prüfen Sie, ob er eingesteckt ist, und versuchen Sie es erneut.</string>
+    <string name="setup_folders_title">Was gesichert wird</string>
+    <string name="setup_folders_text">Diese Ordner wurden auf dem Telefon gefunden. Entfernen Sie den Haken bei allem, was ausgelassen werden soll.</string>
+    <string name="setup_phone_name">Name dieses Telefons (für den Ordner auf dem Stick)</string>
+    <string name="setup_folders_button">Passt so</string>
+    <string name="setup_notify_title">Erinnerungen</string>
+    <string name="setup_notify_text">Die App kann Sie einmal pro Woche daran erinnern, den Stick einzustecken, und nachfragen, wenn Sie ihn einstecken.</string>
+    <string name="setup_notify_button">Erinnerungen erlauben</string>
+
+    <!-- Notifications -->
+    <string name="channel_run">Sicherung läuft</string>
+    <string name="channel_reminder">Erinnerungen an die Sicherung</string>
+    <string name="channel_drive">Stick eingesteckt</string>
+    <string name="channel_result">Sicherungsergebnisse, die Ihre Aufmerksamkeit brauchen</string>
+    <string name="reminder_title">Zeit für eine Sicherung</string>
+    <string name="reminder_text">Stecken Sie Ihren USB-Stick ein und drücken Sie den grünen Knopf.</string>
+    <!-- Verification: each copy read back, and "Check my backup" -->
+    <string name="done_checked">Geprüft</string>
+    <plurals name="done_checked_all">
+        <item quantity="one">Die Datei</item>
+        <item quantity="other">Alle %d Dateien</item>
+    </plurals>
+    <string name="done_checked_some">%1$s von %2$s</string>
+    <string name="done_checked_off">Aus</string>
+    <string name="check_progress_title">Ihre Sicherung wird geprüft…</string>
+    <string name="check_progress_subtitle">Jede Datei auf dem Stick wird gelesen. Lassen Sie ihn eingesteckt.</string>
+    <string name="check_percent_cd">%1$d Prozent geprüft</string>
+    <string name="check_current">%1$s wird geprüft</string>
+    <string name="check_details">%1$s von %2$s</string>
+    <string name="check_stop_note">Anhalten ist sicher. Auf dem Stick wird nichts verändert.</string>
+    <string name="check_safe_title">Ihre Sicherung ist in Ordnung</string>
+    <plurals name="check_safe_text">
+        <item quantity="one">Die Datei auf dem Stick ist in Ordnung.</item>
+        <item quantity="other">Alle %s Dateien auf dem Stick sind in Ordnung.</item>
+    </plurals>
+    <string name="check_empty_text">Auf dem Stick sind noch keine Dateien. Machen Sie zuerst eine Sicherung.</string>
+    <string name="check_problems_title">Einige Dateien brauchen Aufmerksamkeit</string>
+    <plurals name="check_damaged_text">
+        <item quantity="one">1 Datei auf dem Stick ist beschädigt. Sie wird bei der nächsten Sicherung erneut kopiert, wenn sie noch auf dem Telefon ist.</item>
+        <item quantity="other">%s Dateien auf dem Stick sind beschädigt. Sie werden bei der nächsten Sicherung erneut kopiert, wenn sie noch auf dem Telefon sind.</item>
+    </plurals>
+    <plurals name="check_unreadable_text">
+        <item quantity="one">1 Datei auf dem Stick konnte nicht gelesen werden. Wenn das wieder passiert, bitten Sie Ihre Vertrauensperson um einen neuen Stick.</item>
+        <item quantity="other">%s Dateien auf dem Stick konnten nicht gelesen werden. Wenn das wieder passiert, bitten Sie Ihre Vertrauensperson um einen neuen Stick.</item>
+    </plurals>
+    <string name="check_stopped_title">Prüfung angehalten</string>
+    <string name="check_stopped_text">Auf dem Stick wurde nichts verändert. Sie können jederzeit erneut prüfen.</string>
+    <string name="check_lost_text">Stecken Sie ihn wieder ein und prüfen Sie erneut.</string>
+    <string name="check_failed_text">Die Sicherung konnte nicht geprüft werden. Es wurde nichts verändert. Versuchen Sie es erneut oder fragen Sie Ihre Vertrauensperson.</string>
+    <string name="check_safe">In Ordnung</string>
+    <string name="check_problems">Beschädigt oder nicht lesbar</string>
+    <string name="check_button">Meine Sicherung prüfen</string>
+    <string name="check_button_note">Liest jede Datei auf dem Stick, um sicherzugehen, dass sie in Ordnung ist.</string>
+    <string name="history_row_check_ok">Sicherung geprüft: alle %1$s in Ordnung</string>
+    <string name="history_row_check_problems">Sicherung geprüft · beschädigt oder nicht lesbar: %1$d</string>
+    <string name="history_row_check_stopped">Prüfung der Sicherung angehalten.</string>
+    <string name="history_row_check_failed">Prüfung der Sicherung nicht fertig geworden.</string>
+    <string name="settings_verify">Jede kopierte Datei prüfen</string>
+    <string name="settings_verify_note">Langsamer, stellt aber sicher, dass jede Kopie lesbar ist</string>
+    <!-- Browse and restore -->
+    <string name="browse_button">Meine Dateien auf dem Stick ansehen</string>
+    <string name="browse_title">Dateien auf Ihrem Stick</string>
+    <plurals name="browse_files">
+        <item quantity="one">%s Datei</item>
+        <item quantity="other">%s Dateien</item>
+    </plurals>
+    <string name="browse_loading">Stick wird gelesen…</string>
+    <string name="browse_no_drive">Stecken Sie Ihren Sicherungs-Stick ein, um Ihre Dateien zu sehen.</string>
+    <string name="browse_not_yours">Das ist nicht Ihr Sicherungs-Stick. Stecken Sie Ihren eigenen Stick ein, um Ihre Dateien zu sehen.</string>
+    <string name="drives_unreadable">Die Liste der Dateien auf dem Stick konnte nicht gelesen werden. Ziehen Sie den Stick ab, stecken Sie ihn wieder ein und kommen Sie dann hierher zurück.</string>
+    <string name="browse_try_again">Erneut versuchen</string>
+    <string name="browse_empty">Hier sind noch keine Dateien.</string>
+    <string name="browse_folder_photos">Fotos</string>
+    <string name="browse_folder_videos">Videos</string>
+    <string name="browse_folder_downloads">Downloads</string>
+    <string name="browse_folder_documents">Dokumente</string>
+    <string name="browse_folder_music">Musik</string>
+    <string name="browse_folder_recordings">Aufnahmen</string>
+    <string name="browse_folder_other">Sonstiges</string>
+    <string name="browse_date">Datum</string>
+    <string name="browse_size">Größe</string>
+    <string name="browse_from">Aus dem Telefonordner</string>
+    <string name="browse_older">Das ist eine ältere Version. Die neueste ist auch auf dem Stick.</string>
+    <string name="browse_damaged">Diese Kopie auf dem Stick ist beschädigt. Sie kann nicht zurückkopiert werden.</string>
+    <string name="browse_damaged_state">Beschädigte Kopie</string>
+    <string name="restore_button">Zurück aufs Telefon kopieren</string>
+    <string name="restore_working">Wird aufs Telefon kopiert…</string>
+    <string name="restore_done">Aufs Telefon kopiert, in den Ordner %1$s.</string>
+    <string name="restore_renamed">Auf dem Telefon gab es schon eine andere Datei mit diesem Namen, deshalb heißt die Kopie %1$s.</string>
+    <string name="restore_already">Diese Datei ist schon auf dem Telefon, im Ordner %1$s.</string>
+    <string name="restore_damaged">Diese Kopie auf dem Stick ist beschädigt und wurde deshalb nicht kopiert.</string>
+    <string name="restore_missing">Diese Datei ist nicht mehr auf dem Stick.</string>
+    <string name="restore_failed">Die Datei konnte nicht kopiert werden. Prüfen Sie, ob der Stick eingesteckt ist und das Telefon freien Speicher hat, und versuchen Sie es erneut.</string>
+    <string name="restore_top_folder">Hauptordner</string>
+    <!-- Contacts and calendar -->
+    <string name="setup_personal_title">Kontakte und Kalender</string>
+    <string name="setup_personal_text">Die App kann bei jeder Sicherung auch Ihre Kontakte und Ihren Kalender auf den Stick speichern, damit sie sicher sind, wenn das Telefon verloren geht. Das Telefon fragt Sie, ob Sie das erlauben.</string>
+    <string name="setup_personal_button">Ja, speichern</string>
+    <string name="settings_contacts">Kontakte speichern</string>
+    <string name="settings_contacts_note">Eine Kontaktdatei auf dem Stick bei jeder Sicherung</string>
+    <string name="settings_calendar">Kalender speichern</string>
+    <string name="settings_calendar_note">Eine Kalenderdatei auf dem Stick bei jeder Sicherung</string>
+    <string name="settings_contacts_refused">Das Telefon hat das Lesen der Kontakte nicht erlaubt. Erlauben Sie es in den Telefoneinstellungen unter Berechtigungen.</string>
+    <string name="settings_calendar_refused">Das Telefon hat das Lesen des Kalenders nicht erlaubt. Erlauben Sie es in den Telefoneinstellungen unter Berechtigungen.</string>
+    <string name="settings_open_phone_settings">Telefoneinstellungen öffnen</string>
+    <string name="done_contacts">Kontakte</string>
+    <string name="done_calendar">Kalender</string>
+    <string name="done_export_saved">Gespeichert</string>
+    <string name="done_export_unchanged">Keine Änderungen</string>
+    <string name="done_export_failed">Nicht gespeichert</string>
+    <string name="browse_folder_contacts">Kontakte</string>
+    <string name="browse_folder_calendar">Kalender</string>
+    <string name="handoff_contacts">Zurück in die Kontakte übernehmen</string>
+    <string name="handoff_calendar">Zurück in den Kalender übernehmen</string>
+    <string name="handoff_failed">Die Datei konnte nicht geöffnet werden. Prüfen Sie, ob der Stick eingesteckt ist, und versuchen Sie es erneut.</string>
+    <string name="handoff_no_app">Keine App auf diesem Telefon kann diese Datei öffnen. Verwenden Sie „Zurück aufs Telefon kopieren“ und fragen Sie Ihre Vertrauensperson.</string>
+    <string name="browse_saved_from">Gespeichert von</string>
+    <!-- Clear error help: one sentence and one action per problem -->
+    <string name="action_try_again">Erneut versuchen</string>
+    <string name="action_close">Schließen</string>
+    <string name="check_again">Erneut prüfen</string>
+    <string name="problem_new_drive_title">Dieser Stick ist noch nicht eingerichtet</string>
+    <string name="problem_new_drive_text">Bitten Sie Ihre Vertrauensperson, ihn als Sicherungs-Stick auszuwählen.</string>
+    <string name="problem_new_drive_action">Diesen Stick verwenden</string>
+    <string name="problem_drive_full_text">Auf dem Stick ist kein Platz mehr. Alles bisher Kopierte ist sicher. Bitten Sie Ihre Vertrauensperson um einen größeren Stick.</string>
+    <string name="problem_read_only_title">Der Stick nimmt keine neuen Dateien an</string>
+    <string name="problem_read_only_text">Nichts ist verloren. Bitten Sie Ihre Vertrauensperson, den Stick zu prüfen: Er ist vielleicht gesperrt oder beschädigt.</string>
+    <string name="problem_no_access_title">Die App kann Ihre Dateien nicht sehen</string>
+    <string name="problem_no_access_text">Das Telefon lässt die App Ihre Dateien nicht mehr lesen. Tippen Sie auf „Zugriff erlauben“ und schalten Sie es ein.</string>
+    <string name="problem_folders_unreadable_text">Einige Ordner auf dem Telefon konnten nicht gelesen werden, deshalb wurden ihre Dateien nicht kopiert. Bitten Sie Ihre Vertrauensperson, sich die Ordnerliste anzusehen.</string>
+    <string name="problem_mismatch_text">Ein paar Kopien auf dem Stick stimmten nicht mit dem Telefon überein. Tippen Sie auf „Erneut versuchen“, um sie noch einmal zu kopieren. Wenn das immer wieder passiert, bitten Sie Ihre Vertrauensperson um einen neuen Stick.</string>
+    <string name="problem_not_copied_text">Die meisten Dateien sind gesichert. Einige konnten nicht kopiert werden: Tippen Sie auf „Erneut versuchen“. Wenn es wieder passiert, fragen Sie Ihre Vertrauensperson.</string>
+    <string name="problem_too_large_text">Alles andere ist gesichert. Einige Videos sind zu groß für diesen Stick. Ihre Vertrauensperson kann das beheben.</string>
+    <string name="problem_start_refused_text">Das Telefon hat die Sicherung nicht starten lassen. Nichts ist verloren. Tippen Sie auf „Erneut versuchen“.</string>
+    <string name="problem_interrupted_title">Die Sicherung wurde gestoppt</string>
+    <string name="problem_interrupted_text">Das Telefon wurde neu gestartet oder die App wurde geschlossen. Nichts ist verloren: Die nächste Sicherung macht hier weiter.</string>
+    <string name="history_row_full">Gestoppt: Der Stick war nach %1$s voll.</string>
+    <string name="settings_high_contrast">Hoher Kontrast</string>
+    <string name="settings_high_contrast_note">Kräftigere Farben und dickere Linien</string>
+    <string name="settings_speak">Ergebnis laut ansagen</string>
+    <string name="settings_speak_note">Wenn eine Sicherung endet, sagt das Telefon, wie sie gelaufen ist</string>
+    <!-- Drive rotation -->
+    <string name="drive_name_a">Stick A</string>
+    <string name="drive_name_b">Stick B</string>
+    <string name="drive_name_labelled">%1$s (%2$s)</string>
+    <string name="settings_drive2">Zweiter Sicherungs-Stick</string>
+    <string name="settings_drive2_none">Nicht verwendet</string>
+    <string name="settings_drive2_note">Zwei Sticks abwechselnd verwenden und einen außer Haus aufbewahren</string>
+    <string name="settings_swap">Sticks wechseln alle</string>
+    <plurals name="swap_weeks">
+        <item quantity="one">%d Woche</item>
+        <item quantity="other">%d Wochen</item>
+    </plurals>
+    <string name="drive2_choose_other">Anderen Stick wählen</string>
+    <string name="drive2_stop">Nicht mehr verwenden</string>
+    <string name="msg_drive_same">Das ist schon Ihr anderer Sicherungs-Stick. Wählen Sie einen anderen.</string>
+    <string name="msg_drive_removed">Der zweite Stick wird nicht mehr verwendet. Seine Sicherungen bleiben darauf.</string>
+    <string name="step_plug_in_done_drive">Erledigt · %1$s · %2$s frei</string>
+    <string name="swap_notice_title">Zeit, die Sticks zu wechseln</string>
+    <string name="swap_notice_text">Sichern Sie beim nächsten Mal auf %1$s. Bewahren Sie %2$s an einem sicheren Ort außer Haus auf.</string>
+    <string name="reminder_text_drive">Stecken Sie %1$s ein und drücken Sie den grünen Knopf.</string>
+    <!-- Free up space -->
+    <string name="settings_free_up">Speicher auf dem Telefon freigeben</string>
+    <string name="settings_free_up_note">Fotos und Dateien löschen, die sicher auf dem Stick sind</string>
+    <string name="freeup_title">Speicher freigeben</string>
+    <string name="freeup_subtitle">Diese Dateien sind sicher auf %1$s. Wählen Sie die Ordner, die vom Telefon gelöscht werden sollen.</string>
+    <string name="freeup_drive_generic">dem Sicherungs-Stick</string>
+    <string name="freeup_scanning">Dateien, die sicher auf dem Stick sind, werden gesucht…</string>
+    <string name="freeup_none">Noch nichts freizugeben: Keine Datei auf dem Telefon hat eine geprüfte Kopie auf diesem Stick. Machen Sie zuerst eine Sicherung.</string>
+    <string name="freeup_busy">Eine Sicherung läuft. Versuchen Sie es erneut, wenn sie fertig ist.</string>
+    <string name="freeup_note">Jede Datei wird direkt vor dem Löschen noch einmal mit ihrer Kopie auf dem Stick verglichen. Auf dem Stick wird nichts verändert.</string>
+    <string name="freeup_choose">Ordner zum Freigeben wählen</string>
+    <plurals name="freeup_folder_line">
+        <item quantity="one">%1$d Datei · %2$s</item>
+        <item quantity="other">%1$d Dateien · %2$s</item>
+    </plurals>
+    <plurals name="freeup_delete_button">
+        <item quantity="one">%1$d Datei (%2$s) vom Telefon löschen</item>
+        <item quantity="other">%1$d Dateien (%2$s) vom Telefon löschen</item>
+    </plurals>
+    <string name="freeup_confirm_title">Vom Telefon löschen?</string>
+    <plurals name="freeup_confirm_text">
+        <item quantity="one">%1$d Datei (%2$s) wird von diesem Telefon gelöscht. Ihre Kopie bleibt auf %3$s: Um sie zurückzubekommen, kopieren Sie sie vom Stick.</item>
+        <item quantity="other">%1$d Dateien (%2$s) werden von diesem Telefon gelöscht. Ihre Kopien bleiben auf %3$s: Um sie zurückzubekommen, kopieren Sie sie vom Stick.</item>
+    </plurals>
+    <string name="freeup_confirm">Vom Telefon löschen</string>
+    <string name="freeup_working">Jede Datei wird mit ihrer Kopie auf dem Stick verglichen und dann vom Telefon gelöscht. Lassen Sie den Stick eingesteckt.</string>
+    <string name="freeup_progress">%1$d von %2$d</string>
+    <string name="freeup_done_title">Speicher freigegeben</string>
+    <string name="freeup_done_text">%1$s auf dem Telefon freigegeben. Die Dateien sind weiterhin auf dem Stick.</string>
+    <plurals name="freeup_kept">
+        <item quantity="one">%d Datei wurde behalten: Sie hat sich auf dem Telefon geändert, oder ihre Kopie auf dem Stick konnte nicht bestätigt werden.</item>
+        <item quantity="other">%d Dateien wurden behalten: Sie haben sich auf dem Telefon geändert, oder ihre Kopie auf dem Stick konnte nicht bestätigt werden.</item>
+    </plurals>
+    <string name="freeup_drive_lost">Der Stick wurde abgezogen, deshalb wurde nichts mehr gelöscht.</string>
+    <!-- Opt-in encryption -->
+    <string name="action_next">Weiter</string>
+    <string name="key_enter_password">Passwort eingeben</string>
+    <string name="problem_key_needed_title">Das Sicherungspasswort wird gebraucht</string>
+    <string name="problem_key_needed_text">Die Sicherungen sind verschlüsselt, und dieses Telefon braucht einmal das Sicherungspasswort, um sie zu lesen. Fragen Sie Ihre Vertrauensperson.</string>
+    <string name="key_password">Passwort</string>
+    <string name="key_password_again">Noch einmal eingeben</string>
+    <plurals name="key_password_short">
+        <item quantity="one">Mindestens %1$d Zeichen</item>
+        <item quantity="other">Mindestens %1$d Zeichen</item>
+    </plurals>
+    <string name="key_password_mismatch">Die beiden Passwörter sind verschieden</string>
+    <string name="key_password_wrong">Dieses Passwort ist nicht richtig</string>
+    <string name="key_unlock_title">Sicherungspasswort</string>
+    <string name="key_unlock_text">Geben Sie das Passwort ein, das beim Einschalten der Verschlüsselung gewählt wurde.</string>
+    <string name="key_unlock_confirm">Entsperren</string>
+    <string name="key_page_title">%1$s: Wiederherstellungsschlüssel</string>
+    <string name="key_page_text">Dieser Schlüssel öffnet die verschlüsselten Sicherungen, wenn das Passwort vergessen wurde. Bewahren Sie dieses Blatt an einem sicheren Ort auf, nicht beim Telefon und nicht beim Stick. Installieren Sie auf einem Computer das kostenlose Programm \"age\", speichern Sie den Schlüssel unten in einer Datei namens key.txt und führen Sie aus: age -d -i key.txt DATEI.age</string>
+    <string name="key_recovery_title">Wiederherstellungsschlüssel</string>
+    <string name="key_recovery_text">Wenn das Passwort vergessen wird, ist dieser Schlüssel der einzige Weg, die verschlüsselten Sicherungen zu öffnen. Drucken Sie ihn aus oder schreiben Sie ihn genau ab, und bewahren Sie ihn an einem sicheren Ort auf, nicht beim Telefon und nicht beim Stick.</string>
+    <string name="key_recovery_qr_cd">Der Wiederherstellungsschlüssel als QR-Code</string>
+    <string name="key_recovery_print">Drucken</string>
+    <string name="key_recovery_kept">Ich habe den Wiederherstellungsschlüssel ausgedruckt oder aufgeschrieben</string>
+    <string name="settings_encrypt">Sicherungen verschlüsseln</string>
+    <string name="settings_encrypt_on">An</string>
+    <string name="settings_encrypt_off">Aus</string>
+    <string name="settings_encrypt_note">Neue Sicherungen mit einem Passwort schützen</string>
+    <string name="encrypt_intro_title">Sicherungen verschlüsseln?</string>
+    <string name="encrypt_intro_text">Neue Sicherungen werden mit einem Passwort geschützt, damit niemand sie ansehen kann, wenn der Stick verloren geht. Zum Sichern wird nie nach dem Passwort gefragt: Es wird gebraucht, um die Sicherungen auf einem Computer oder einem neuen Telefon zu öffnen. Wenn Passwort und Wiederherstellungsschlüssel beide verloren gehen, lassen sich die Sicherungen nicht mehr öffnen. Die Sicherungen, die schon auf dem Stick sind, bleiben, wie sie sind, und die erste verschlüsselte Sicherung kopiert alles noch einmal in einen neuen Ordner.</string>
+    <string name="encrypt_password_title">Sicherungspasswort wählen</string>
+    <string name="encrypt_password_text">Die Vertrauensperson verwahrt dieses Passwort. Mindestens 8 Zeichen.</string>
+    <string name="encrypt_preparing">Schlüssel wird erstellt…</string>
+    <string name="encrypt_turn_on">Verschlüsselung einschalten</string>
+    <string name="encrypt_resume_text">Neue Sicherungen werden wieder verschlüsselt, mit demselben Passwort und Wiederherstellungsschlüssel wie zuvor.</string>
+    <string name="encrypt_resume_confirm">Einschalten</string>
+    <string name="encrypt_show_key">Wiederherstellungsschlüssel anzeigen</string>
+    <string name="encrypt_change_password">Passwort ändern</string>
+    <string name="encrypt_new_password_text">Mindestens 8 Zeichen. Schlüsseldateien, die schon auf den Sticks sind, lassen sich weiterhin mit dem alten Passwort öffnen, da dort nichts gelöscht wird.</string>
+    <string name="encrypt_turn_off">Verschlüsselung ausschalten</string>
+    <string name="encrypt_off_text">Neue Sicherungen werden nicht mehr verschlüsselt. Die verschlüsselten Sicherungen bleiben auf dem Stick, und dieses Telefon kann sie weiterhin öffnen.</string>
+    <string name="encrypt_off_confirm">Ausschalten</string>
+    <string name="msg_encryption_on">Die Verschlüsselung ist an. Die nächste Sicherung beginnt eine neue, verschlüsselte Kopie.</string>
+    <string name="msg_encryption_off">Die Verschlüsselung ist für neue Sicherungen aus.</string>
+    <string name="msg_password_changed">Passwort geändert. Jeder Stick bekommt bei seiner nächsten Sicherung die neue Schlüsseldatei.</string>
+    <string name="encrypted_readme">Diese Sicherungen sind mit age (https://age-encryption.org) verschlüsselt, einem freien und offenen Format.\n\nSo öffnen Sie eine Datei auf einem Computer:\n1. Installieren Sie das kostenlose Programm age (oder rage).\n2. Nehmen Sie im Ordner \"Backup key\" die neueste Schlüsseldatei.\n3. Führen Sie zum Beispiel aus:\n   age -d -i \"Backup key/SCHLÜSSELDATEI.age\" -o foto.jpg \"TELEFON (encrypted)/Photos/2026/12/foto.jpg.age\"\n   Es fragt nach dem Sicherungspasswort.\n\nOhne Passwort: Speichern Sie den Wiederherstellungsschlüssel (die Zeile, die mit AGE-SECRET-KEY-1 beginnt) in einer Textdatei namens key.txt und verwenden Sie stattdessen -i key.txt.\n\nEine Schlüsseldatei, die vor einer Passwortänderung erstellt wurde, öffnet die Sicherungen weiterhin mit dem damaligen Passwort.\n</string>
+</resources>

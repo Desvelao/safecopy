@@ -1,0 +1,38 @@
+build/
+.gradle/
+.kotlin/
+local.properties
+*.jks
+*.keystore
+keystore.properties
+.idea/
+*.iml
+.env
+
+# Added by git-repo-prep
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.apk
+*.aab
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+.claude/settings.local.json
+*.bak-*
+dist/
+
+# Added by git-repo-prep (Android extras)
+captures/
+.cxx/
+.externalNativeBuild/
+*.hprof
+
+# Local planning files, kept out of the repo
+/tasks.csv
+/PLAN.md

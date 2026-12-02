@@ -1,0 +1,510 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- app_name comes from the build (app.properties). -->
+
+    <!-- Common actions -->
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">OK</string>
+    <string name="action_save">Save</string>
+    <string name="action_add">Add</string>
+    <string name="action_up">Up one folder</string>
+    <string name="action_finish">Finish</string>
+    <string name="action_not_now">Not now</string>
+    <string name="locked">Locked</string>
+
+    <!-- Home -->
+    <string name="status_never">No backup yet</string>
+    <string name="status_green">Your phone is safe · last backup %1$s</string>
+    <string name="status_amber">Time for a backup · last one %1$s</string>
+    <string name="status_red">Your phone needs a backup · last one %1$s</string>
+    <string name="ago_today">today</string>
+    <string name="ago_yesterday">yesterday</string>
+    <plurals name="ago_days">
+        <item quantity="one">%d day ago</item>
+        <item quantity="other">%d days ago</item>
+    </plurals>
+    <string name="settings_locked_cd">Settings (locked)</string>
+    <string name="step_plug_in">Plug in your USB drive</string>
+    <string name="step_plug_in_done_free">Done · %1$s free</string>
+    <string name="step_done">Done</string>
+    <string name="step_plug_in_waiting">Not plugged in yet</string>
+    <string name="step_plug_in_not_yours">This is not your backup drive</string>
+    <string name="step_press">Press the green button</string>
+    <string name="step_state_done">Done</string>
+    <string name="step_state_now">Do this now</string>
+    <string name="step_state_later">Later</string>
+    <string name="step_state_problem">Needs attention</string>
+    <string name="step_wait">Wait for the green tick</string>
+    <string name="backup_now">Back up now</string>
+    <string name="backup_continue">Continue backup</string>
+    <string name="estimate_line">About %1$s · %2$s</string>
+    <string name="estimate_line_quick">Less than a minute · %1$s</string>
+    <string name="estimate_checking">Checking what is new…</string>
+    <string name="estimate_ready">Ready when you are</string>
+    <string name="estimate_nothing_new">Everything is already on the drive</string>
+    <string name="estimate_plug_in">Plug in your USB drive to start</string>
+    <plurals name="new_files">
+        <item quantity="one">%d new file</item>
+        <item quantity="other">%d new files</item>
+    </plurals>
+    <plurals name="backups_count">
+        <item quantity="one">%d backup</item>
+        <item quantity="other">%d backups</item>
+    </plurals>
+    <string name="reminder_tile">Reminder</string>
+    <string name="reminder_off">Off</string>
+    <string name="reminder_every_day_name">Every %1$s</string>
+    <string name="reminder_every_weeks_on">Every %1$d weeks, %2$s</string>
+    <string name="drive_missing_title">Plug in your backup drive</string>
+    <string name="drive_missing_text">The USB drive is not plugged in. Plug it in, wait a moment, and press the button again.</string>
+    <string name="drive_not_yours_title">This is not your backup drive</string>
+    <string name="drive_not_yours_text">Plug in your own backup drive. To use this drive instead, ask your helper.</string>
+    <string name="drive_use_this">Use this drive instead</string>
+    <string name="issue_space_title">The drive is full</string>
+    <string name="issue_space">The backup needs %1$s but the drive only has %2$s free. Ask your helper for a bigger drive.</string>
+    <string name="issue_battery_title">The battery is too low</string>
+    <string name="issue_battery_block">The battery is at %1$d%%. Plug in the charger and try again.</string>
+    <string name="issue_battery_warn">The battery is at %1$d%%. It is best to plug in the charger.</string>
+    <plurals name="issue_too_large">
+        <item quantity="one">%1$d video is too big for this drive and was left out (%2$s). Your helper can format the drive as exFAT to fix this.</item>
+        <item quantity="other">%1$d videos are too big for this drive and were left out (%2$s). Your helper can format the drive as exFAT to fix this.</item>
+    </plurals>
+    <string name="plugin_title">Your backup drive is plugged in</string>
+    <string name="plugin_text">Back up now?</string>
+
+    <!-- Backing up -->
+    <string name="progress_title">Backing up…</string>
+    <string name="progress_preparing">Getting ready…</string>
+    <string name="progress_subtitle">Leave the drive plugged in</string>
+    <string name="progress_scanning">Looking for new photos and files</string>
+    <plurals name="progress_files">
+        <item quantity="one">%1$s of %2$s file</item>
+        <item quantity="other">%1$s of %2$s files</item>
+    </plurals>
+    <string name="progress_percent_cd">%1$d percent copied</string>
+    <string name="progress_time_left">About %1$s left</string>
+    <string name="progress_time_left_quick">Less than a minute left</string>
+    <string name="progress_estimating">Working out the time left…</string>
+    <string name="progress_copying">Copying %1$s</string>
+    <string name="progress_details">%1$s of %2$s · %3$d already on the drive</string>
+    <string name="progress_stop">Stop for now</string>
+    <string name="progress_stop_note">Stopping is safe. Next time it continues from here.</string>
+    <string name="duration_under_minute">less than a minute</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+
+    <!-- Done -->
+    <string name="done_title">All done!</string>
+    <string name="done_text">Your phone is safely backed up.</string>
+    <string name="done_partial_title">Almost done</string>
+    <string name="done_stopped_title">Backup paused</string>
+    <string name="done_stopped_text">Next time it continues from here.</string>
+    <string name="paused_time_limit_text">Android only lets a copy run for a few hours a day. Nothing copied so far is lost: press the button again later.</string>
+    <string name="done_lost_title">The drive was unplugged</string>
+    <string name="done_lost_text">Plug it back in and press the button. It continues where it stopped.</string>
+    <string name="done_failed_title">Something went wrong</string>
+    <string name="done_failed_text">Nothing was lost. Try again, or ask your helper.</string>
+    <string name="done_copied">New files copied</string>
+    <string name="done_problems">Problems</string>
+    <string name="done_problems_none">None</string>
+    <string name="done_took">Took</string>
+    <string name="done_eject">Eject the USB drive, then unplug it and keep it somewhere safe.</string>
+    <string name="done_eject_how">Eject the drive</string>
+
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="history_title_long">Past backups</string>
+    <plurals name="history_on_drive">
+        <item quantity="one">%d file is on your drive</item>
+        <item quantity="other">%d files are on your drive</item>
+    </plurals>
+    <string name="history_subtitle_unknown">Every backup you have made</string>
+    <string name="history_empty">No backups yet. Press the green button on the main screen to make the first one.</string>
+    <string name="history_row_ok">%1$s · %2$s</string>
+    <plurals name="history_row_partial">
+        <item quantity="one">%1$s · %2$s could not be copied</item>
+        <item quantity="other">%1$s · %2$s could not be copied</item>
+    </plurals>
+    <string name="history_row_stopped">Paused after %1$s.</string>
+    <string name="history_row_lost">Stopped: the drive was unplugged after %1$s.</string>
+    <string name="history_row_interrupted">Stopped: the phone restarted or the app was closed.</string>
+    <string name="history_finished_later">The next backup finished the job.</string>
+    <string name="history_row_failed">Did not finish. Nothing was lost.</string>
+    <string name="date_today">Today, %1$s</string>
+    <string name="date_yesterday">Yesterday, %1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_save">What to save</string>
+    <string name="settings_section_drives">Drives</string>
+    <string name="drives_section_mine">Your drives</string>
+    <string name="drives_section_files">Your files</string>
+    <string name="drives_summary_both">Drive A and B</string>
+    <string name="settings_section_safety">Safety</string>
+    <string name="settings_section_reminders">Reminders</string>
+    <string name="settings_notify_off_title">Notifications are off</string>
+    <string name="settings_notify_off_text">Reminders and backup results cannot appear until notifications are turned on for this app.</string>
+    <string name="settings_notify_off_action">Turn on notifications</string>
+    <string name="settings_section_space">Phone space</string>
+    <string name="settings_section_pin">Helper PIN</string>
+    <string name="settings_text_size">Text size</string>
+    <string name="text_normal">Normal</string>
+    <string name="text_large">Large</string>
+    <string name="settings_reminder_day">Reminder day</string>
+    <string name="settings_sound">Sound when done</string>
+    <string name="settings_section_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_section_language">Language</string>
+    <string name="language_system">System default</string>
+    <string name="settings_folders">Folders to back up</string>
+    <plurals name="folders_count">
+        <item quantity="one">%d folder</item>
+        <item quantity="other">%d folders</item>
+    </plurals>
+    <string name="settings_drive">Backup drive</string>
+    <string name="settings_drive_none">Not chosen</string>
+    <string name="settings_reminder">Reminder</string>
+    <string name="reminder_weekly">Every week</string>
+    <string name="reminder_weeks">Every %1$d weeks</string>
+    <string name="settings_pin">Helper PIN</string>
+    <string name="settings_pin_on">On</string>
+    <string name="settings_pin_off">Not set</string>
+    <string name="settings_pin_remove">Turn off the helper PIN</string>
+    <string name="settings_restore">Restore last working settings</string>
+    <string name="settings_helper_note">Settings with a lock were set up by your helper. Ask them before changing them.</string>
+    <string name="settings_helper_note_no_pin">A helper can set a PIN so important settings are not changed by mistake.</string>
+    <string name="settings_unlock">Unlock with helper PIN</string>
+    <string name="settings_lock_now">Lock now</string>
+    <string name="settings_set_pin">Set a helper PIN</string>
+    <string name="settings_version">%1$s v%2$s</string>
+    <plurals name="helper_mode_banner">
+        <item quantity="one">Helper mode · locks again in %d minute</item>
+        <item quantity="other">Helper mode · locks again in %d minutes</item>
+    </plurals>
+    <string name="pin_unlock_title">Helper PIN</string>
+    <string name="pin_unlock_text">These settings are for your helper. Type the helper PIN to change them.</string>
+    <string name="pin_label">PIN</string>
+    <string name="pin_wrong">That PIN is not right</string>
+    <plurals name="pin_wait">
+        <item quantity="one">Too many tries. Wait %1$d second, then try again.</item>
+        <item quantity="other">Too many tries. Wait %1$d seconds, then try again.</item>
+    </plurals>
+    <string name="pin_unlock">Unlock</string>
+    <string name="pin_forgot">Forgot the PIN?</string>
+    <string name="pin_set_title">Set a helper PIN</string>
+    <string name="pin_set_text">4 to 8 digits. Use a PIN different from the phone\'s screen lock, and keep it away from the phone.</string>
+    <string name="pin_new">New PIN</string>
+    <string name="pin_again">Type it again</string>
+    <string name="pin_mismatch">The two PINs are different</string>
+    <string name="pin_remove_text">Anyone will be able to change the folders, the drive and the reminder.</string>
+    <string name="pin_remove_confirm">Turn off</string>
+    <string name="restore_text">The folders, drive and reminder go back to how they were at the last backup that worked.</string>
+    <string name="restore_confirm">Restore</string>
+    <string name="reset_title">Reset the app?</string>
+    <string name="reset_text">This removes the helper PIN and all settings, and starts the setup again. The list of past backups stays, and nothing on the drive is touched.</string>
+    <string name="reset_confirm">Reset</string>
+    <string name="msg_restored">Settings restored</string>
+    <string name="msg_nothing_to_restore">There is no successful backup to restore settings from yet</string>
+    <string name="msg_drive_saved">Backup drive saved</string>
+    <string name="msg_drive_failed">That drive could not be used. Try again, or choose another folder.</string>
+    <string name="msg_pin_set">Helper PIN set</string>
+    <string name="msg_pin_removed">Helper PIN turned off</string>
+    <string name="msg_locked">Locked: ask your helper to unlock settings first</string>
+    <string name="about_title">About</string>
+    <string name="about_version">Version %1$s (build %2$d)</string>
+    <string name="about_no_browser">No browser found</string>
+    <string name="about_dedication">With ❤️ for mum</string>
+
+    <!-- Folders -->
+    <string name="folders_title">Folders to back up</string>
+    <string name="folders_subtitle">Found automatically. Untick what to leave out.</string>
+    <string name="folder_camera">Camera photos</string>
+    <string name="folder_pictures">Pictures</string>
+    <string name="folder_whatsapp">WhatsApp photos and videos</string>
+    <string name="folder_whatsapp_business">WhatsApp Business photos and videos</string>
+    <string name="folder_downloads">Downloads</string>
+    <string name="folder_documents">Documents</string>
+    <string name="folder_movies">Videos</string>
+    <string name="folder_recordings">Recordings</string>
+    <string name="folder_music">Music</string>
+    <string name="folders_add">+ Add another folder</string>
+    <string name="folders_private_note">WhatsApp chats and other apps\' private data cannot be backed up. Their photos and videos can.</string>
+    <string name="folders_skip">Always skip</string>
+    <string name="folders_add_rule">+ Add rule</string>
+    <string name="folders_remove_rule">Remove rule %1$s</string>
+    <string name="folders_add_rule_title">Add a rule</string>
+    <string name="folders_add_rule_text">A file or folder name to skip. * matches anything, for example *.tmp</string>
+    <string name="folders_save">Save and lock</string>
+    <string name="folders_none_selected">Tick at least one folder to back up.</string>
+    <string name="folders_leave_title">Save changes?</string>
+    <string name="folders_leave_text">You changed the folders or the rules. Save them before going back?</string>
+    <string name="folders_leave_discard">Don\'t save</string>
+    <string name="folders_browser_title">Choose a folder</string>
+    <string name="folders_browser_empty">No folders here</string>
+    <string name="folders_browser_loading">Looking…</string>
+    <string name="folders_browser_choose">Choose this folder</string>
+
+    <!-- Setup -->
+    <string name="setup_step_of">Step %1$d of %2$d</string>
+    <string name="setup_welcome_title">Keep your photos safe</string>
+    <string name="setup_welcome_text">This app copies the photos and files on your phone to a USB drive. It never deletes anything. Setting it up takes two minutes.</string>
+    <string name="setup_start">Start</string>
+    <string name="setup_files_title">Allow access to your files</string>
+    <string name="setup_files_text">To copy your photos and files, the app needs permission. On the next screen, turn on the switch, then come back.</string>
+    <string name="setup_files_button">Allow access</string>
+    <string name="setup_files_refused">Access was not allowed, so the app cannot copy your files. Open the app\'s settings, choose Permissions and allow Files (or Storage), then come back.</string>
+    <string name="setup_files_open_settings">Open the app\'s settings</string>
+    <string name="setup_drive_title">Choose your USB drive</string>
+    <string name="setup_drive_text">Plug in the USB drive and press the button. In the next screen: open the menu (☰), choose the USB drive, press “Create new folder”, call it PhoneBackup, and press “Use this folder”.</string>
+    <string name="setup_drive_button">Choose the USB drive</string>
+    <string name="setup_drive_error">That drive could not be used. Check that it is plugged in and try again.</string>
+    <string name="setup_folders_title">What to back up</string>
+    <string name="setup_folders_text">These folders were found on the phone. Untick what to leave out.</string>
+    <string name="setup_phone_name">Name of this phone (used for the folder on the drive)</string>
+    <string name="setup_folders_button">Looks good</string>
+    <string name="setup_notify_title">Reminders</string>
+    <string name="setup_notify_text">The app can remind you once a week to plug in the drive, and ask when you plug it in.</string>
+    <string name="setup_notify_button">Allow reminders</string>
+
+    <!-- Notifications -->
+    <string name="channel_run">Backup in progress</string>
+    <string name="channel_reminder">Backup reminders</string>
+    <string name="channel_drive">Drive plugged in</string>
+    <string name="channel_result">Backup results that need you</string>
+    <string name="reminder_title">Time to back up</string>
+    <string name="reminder_text">Plug in your USB drive and press the green button.</string>
+    <!-- Verification: each copy read back, and "Check my backup" -->
+    <string name="done_checked">Checked</string>
+    <plurals name="done_checked_all">
+        <item quantity="one">The file</item>
+        <item quantity="other">All %d files</item>
+    </plurals>
+    <string name="done_checked_some">%1$s of %2$s</string>
+    <string name="done_checked_off">Off</string>
+    <string name="check_progress_title">Checking your backup…</string>
+    <string name="check_progress_subtitle">Reading every file on the drive. Leave it plugged in.</string>
+    <string name="check_percent_cd">%1$d percent checked</string>
+    <string name="check_current">Checking %1$s</string>
+    <string name="check_details">%1$s of %2$s</string>
+    <string name="check_stop_note">Stopping is safe. Nothing on the drive is changed.</string>
+    <string name="check_safe_title">Your backup is safe</string>
+    <plurals name="check_safe_text">
+        <item quantity="one">The file on the drive is safe.</item>
+        <item quantity="other">All %s files on the drive are safe.</item>
+    </plurals>
+    <string name="check_empty_text">There are no files on the drive yet. Make a backup first.</string>
+    <string name="check_problems_title">Some files need attention</string>
+    <plurals name="check_damaged_text">
+        <item quantity="one">1 file on the drive is damaged. It will be copied again at the next backup, if it is still on the phone.</item>
+        <item quantity="other">%s files on the drive are damaged. They will be copied again at the next backup, if they are still on the phone.</item>
+    </plurals>
+    <plurals name="check_unreadable_text">
+        <item quantity="one">1 file could not be read on the drive. If this happens again, ask your helper for a new drive.</item>
+        <item quantity="other">%s files could not be read on the drive. If this happens again, ask your helper for a new drive.</item>
+    </plurals>
+    <string name="check_stopped_title">Check paused</string>
+    <string name="check_stopped_text">Nothing on the drive was changed. You can check again at any time.</string>
+    <string name="check_lost_text">Plug it back in and check again.</string>
+    <string name="check_failed_text">The backup could not be checked. Nothing was changed. Try again, or ask your helper.</string>
+    <string name="check_safe">Safe</string>
+    <string name="check_problems">Damaged or unreadable</string>
+    <string name="check_button">Check my backup</string>
+    <string name="check_button_note">Reads every file on the drive to make sure it is safe.</string>
+    <string name="history_row_check_ok">Backup checked: all %1$s safe</string>
+    <string name="history_row_check_problems">Backup checked · damaged or unreadable: %1$d</string>
+    <string name="history_row_check_stopped">Check of the backup paused.</string>
+    <string name="history_row_check_failed">Backup check did not finish.</string>
+    <string name="settings_verify">Check each copied file</string>
+    <string name="settings_verify_note">Slower, but makes sure every copy can be read</string>
+    <!-- Browse and restore -->
+    <string name="browse_button">See my files on the drive</string>
+    <string name="browse_title">Files on your drive</string>
+    <plurals name="browse_files">
+        <item quantity="one">%s file</item>
+        <item quantity="other">%s files</item>
+    </plurals>
+    <string name="browse_loading">Reading the drive…</string>
+    <string name="browse_no_drive">Plug in your backup drive to see your files.</string>
+    <string name="browse_not_yours">This is not your backup drive. Plug in your own drive to see your files.</string>
+    <string name="drives_unreadable">The list of files on the drive could not be read. Unplug the drive, plug it in again, then come back here.</string>
+    <string name="browse_try_again">Try again</string>
+    <string name="browse_empty">There are no files here yet.</string>
+    <string name="browse_folder_photos">Photos</string>
+    <string name="browse_folder_videos">Videos</string>
+    <string name="browse_folder_downloads">Downloads</string>
+    <string name="browse_folder_documents">Documents</string>
+    <string name="browse_folder_music">Music</string>
+    <string name="browse_folder_recordings">Recordings</string>
+    <string name="browse_folder_other">Other</string>
+    <string name="browse_date">Date</string>
+    <string name="browse_size">Size</string>
+    <string name="browse_from">From the phone folder</string>
+    <string name="browse_older">This is an older version. The newest one is also on the drive.</string>
+    <string name="browse_damaged">This copy on the drive is damaged. It cannot be copied back.</string>
+    <string name="browse_damaged_state">Damaged copy</string>
+    <string name="restore_button">Copy back to the phone</string>
+    <string name="restore_working">Copying to the phone…</string>
+    <string name="restore_done">Copied to the phone, in the folder %1$s.</string>
+    <string name="restore_renamed">The phone already had a different file with this name, so the copy is called %1$s.</string>
+    <string name="restore_already">This file is already on the phone, in the folder %1$s.</string>
+    <string name="restore_damaged">This copy on the drive is damaged, so it was not copied.</string>
+    <string name="restore_missing">This file is no longer on the drive.</string>
+    <string name="restore_failed">Could not copy the file. Make sure the drive is plugged in and the phone has free space, then try again.</string>
+    <string name="restore_top_folder">the main folder</string>
+    <!-- Contacts and calendar -->
+    <string name="setup_personal_title">Contacts and calendar</string>
+    <string name="setup_personal_text">The app can also save your contacts and your calendar to the drive at each backup, so they are safe if the phone is lost. The phone will ask you to allow it.</string>
+    <string name="setup_personal_button">Yes, save them</string>
+    <string name="settings_contacts">Save contacts</string>
+    <string name="settings_contacts_note">A contacts file on the drive at each backup</string>
+    <string name="settings_calendar">Save calendar</string>
+    <string name="settings_calendar_note">A calendar file on the drive at each backup</string>
+    <string name="settings_contacts_refused">The phone did not allow reading the contacts. Allow it in the phone settings, under Permissions.</string>
+    <string name="settings_calendar_refused">The phone did not allow reading the calendar. Allow it in the phone settings, under Permissions.</string>
+    <string name="settings_open_phone_settings">Open phone settings</string>
+    <string name="done_contacts">Contacts</string>
+    <string name="done_calendar">Calendar</string>
+    <string name="done_export_saved">Saved</string>
+    <string name="done_export_unchanged">No changes</string>
+    <string name="done_export_failed">Not saved</string>
+    <string name="browse_folder_contacts">Contacts</string>
+    <string name="browse_folder_calendar">Calendar</string>
+    <string name="handoff_contacts">Put back into Contacts</string>
+    <string name="handoff_calendar">Put back into Calendar</string>
+    <string name="handoff_failed">Could not open the file. Make sure the drive is plugged in, then try again.</string>
+    <string name="handoff_no_app">No app on this phone can open this file. Use \"Copy back to the phone\" and ask your helper.</string>
+    <string name="browse_saved_from">Saved from</string>
+    <!-- Clear error help: one sentence and one action per problem -->
+    <string name="action_try_again">Try again</string>
+    <string name="action_close">Close</string>
+    <string name="check_again">Check again</string>
+    <string name="problem_new_drive_title">This drive is not set up yet</string>
+    <string name="problem_new_drive_text">Ask your helper to choose it as your backup drive.</string>
+    <string name="problem_new_drive_action">Use this drive</string>
+    <string name="problem_drive_full_text">The drive has no room left. Everything copied so far is safe. Ask your helper for a bigger drive.</string>
+    <string name="problem_read_only_title">The drive does not accept new files</string>
+    <string name="problem_read_only_text">Nothing was lost. Ask your helper to check the drive: it may be locked or damaged.</string>
+    <string name="problem_no_access_title">The app cannot see your files</string>
+    <string name="problem_no_access_text">The phone no longer lets the app read your files. Press \"Allow access\" and switch it on.</string>
+    <string name="problem_folders_unreadable_text">Some folders on the phone could not be read, so their files were not copied. Ask your helper to look at the list of folders.</string>
+    <string name="problem_mismatch_text">A few copies on the drive did not match the phone. Press \"Try again\" to copy them again. If this keeps happening, ask your helper for a new drive.</string>
+    <string name="problem_not_copied_text">Most files are backed up. A few could not be copied: press \"Try again\". If it happens again, ask your helper.</string>
+    <string name="problem_too_large_text">Everything else is backed up. Some videos are too big for this drive. Your helper can fix this.</string>
+    <string name="problem_start_refused_text">The phone did not let the backup start. Nothing was lost. Press \"Try again\".</string>
+    <string name="problem_interrupted_title">The backup was stopped</string>
+    <string name="problem_interrupted_text">The phone restarted or the app was closed. Nothing was lost: the next backup continues from here.</string>
+    <string name="history_row_full">Stopped: the drive was full after %1$s.</string>
+    <string name="settings_high_contrast">High contrast</string>
+    <string name="settings_high_contrast_note">Stronger colours and thicker lines</string>
+    <string name="settings_speak">Say the result out loud</string>
+    <string name="settings_speak_note">When a backup ends, the phone says how it went</string>
+    <!-- Drive rotation -->
+    <string name="drive_name_a">Drive A</string>
+    <string name="drive_name_b">Drive B</string>
+    <string name="drive_name_labelled">%1$s (%2$s)</string>
+    <string name="settings_drive2">Second backup drive</string>
+    <string name="settings_drive2_none">Not used</string>
+    <string name="settings_drive2_note">Use two drives in turn and keep one away from home</string>
+    <string name="settings_swap">Swap drives every</string>
+    <plurals name="swap_weeks">
+        <item quantity="one">%d week</item>
+        <item quantity="other">%d weeks</item>
+    </plurals>
+    <string name="drive2_choose_other">Choose another drive</string>
+    <string name="drive2_stop">Stop using it</string>
+    <string name="msg_drive_same">That is already your other backup drive. Choose a different one.</string>
+    <string name="msg_drive_removed">The second drive is no longer used. Its backups stay on it.</string>
+    <string name="step_plug_in_done_drive">Done · %1$s · %2$s free</string>
+    <string name="swap_notice_title">Time to swap drives</string>
+    <string name="swap_notice_text">Next time, back up to %1$s. Keep %2$s somewhere safe, away from home.</string>
+    <string name="reminder_text_drive">Plug in %1$s and press the green button.</string>
+    <!-- Free up space -->
+    <string name="settings_free_up">Free up space on the phone</string>
+    <string name="settings_free_up_note">Delete photos and files that are safely on the drive</string>
+    <string name="freeup_title">Free up space</string>
+    <string name="freeup_subtitle">These files are safely on %1$s. Choose the folders to delete from the phone.</string>
+    <string name="freeup_drive_generic">the backup drive</string>
+    <string name="freeup_scanning">Looking for files that are safely on the drive…</string>
+    <string name="freeup_none">Nothing to free up yet: no file on the phone has a checked copy on this drive. Make a backup first.</string>
+    <string name="freeup_busy">A backup is running. Try again when it has finished.</string>
+    <string name="freeup_note">Each file is compared with its copy on the drive again just before it is deleted. Nothing on the drive is changed.</string>
+    <string name="freeup_choose">Choose folders to free up</string>
+    <plurals name="freeup_folder_line">
+        <item quantity="one">%1$d file · %2$s</item>
+        <item quantity="other">%1$d files · %2$s</item>
+    </plurals>
+    <plurals name="freeup_delete_button">
+        <item quantity="one">Delete %1$d file (%2$s) from the phone</item>
+        <item quantity="other">Delete %1$d files (%2$s) from the phone</item>
+    </plurals>
+    <string name="freeup_confirm_title">Delete from the phone?</string>
+    <plurals name="freeup_confirm_text">
+        <item quantity="one">%1$d file (%2$s) will be deleted from this phone. Its copy stays on %3$s: to get it back, copy it from the drive.</item>
+        <item quantity="other">%1$d files (%2$s) will be deleted from this phone. Their copies stay on %3$s: to get them back, copy them from the drive.</item>
+    </plurals>
+    <string name="freeup_confirm">Delete from phone</string>
+    <string name="freeup_working">Comparing each file with its copy on the drive, then deleting it from the phone. Leave the drive plugged in.</string>
+    <string name="freeup_progress">%1$d of %2$d</string>
+    <string name="freeup_done_title">Space freed</string>
+    <string name="freeup_done_text">%1$s freed on the phone. The files are still on the drive.</string>
+    <plurals name="freeup_kept">
+        <item quantity="one">%d file was kept: it changed on the phone, or its copy on the drive could not be confirmed.</item>
+        <item quantity="other">%d files were kept: they changed on the phone, or their copy on the drive could not be confirmed.</item>
+    </plurals>
+    <string name="freeup_drive_lost">The drive was unplugged, so nothing more was deleted.</string>
+    <!-- Opt-in encryption -->
+    <string name="action_next">Next</string>
+    <string name="key_enter_password">Enter the password</string>
+    <string name="problem_key_needed_title">The backup password is needed</string>
+    <string name="problem_key_needed_text">The backups are encrypted, and this phone needs the backup password once to read them. Ask your helper.</string>
+    <string name="key_password">Password</string>
+    <string name="key_password_again">Type it again</string>
+    <plurals name="key_password_short">
+        <item quantity="one">At least %1$d character</item>
+        <item quantity="other">At least %1$d characters</item>
+    </plurals>
+    <string name="key_password_mismatch">The two passwords are different</string>
+    <string name="key_password_wrong">That password is not right</string>
+    <string name="key_unlock_title">Backup password</string>
+    <string name="key_unlock_text">Type the password that was chosen when encryption was turned on.</string>
+    <string name="key_unlock_confirm">Unlock</string>
+    <string name="key_page_title">%1$s: recovery key</string>
+    <string name="key_page_text">This key opens the encrypted backups if the password is forgotten. Keep this page somewhere safe, away from the phone and the drive. On a computer, install the free tool \"age\", save the key below in a file called key.txt, and run: age -d -i key.txt FILE.age</string>
+    <string name="key_recovery_title">Recovery key</string>
+    <string name="key_recovery_text">If the password is forgotten, this key is the only way to open the encrypted backups. Print it or write it down exactly, and keep it somewhere safe, away from the phone and the drive.</string>
+    <string name="key_recovery_qr_cd">The recovery key as a QR code</string>
+    <string name="key_recovery_print">Print</string>
+    <string name="key_recovery_kept">I have printed or written down the recovery key</string>
+    <string name="settings_encrypt">Encrypt backups</string>
+    <string name="settings_encrypt_on">On</string>
+    <string name="settings_encrypt_off">Off</string>
+    <string name="settings_encrypt_note">Lock new backups with a password</string>
+    <string name="encrypt_intro_title">Encrypt the backups?</string>
+    <string name="encrypt_intro_text">New backups will be locked with a password, so nobody can look at them if the drive is lost. Backing up never asks for the password: it is needed to open the backups on a computer or a new phone. If both the password and the recovery key are lost, the backups cannot be opened. The backups already on the drive stay as they are, and the first encrypted backup copies everything again into a new folder.</string>
+    <string name="encrypt_password_title">Choose a backup password</string>
+    <string name="encrypt_password_text">The helper keeps this password. At least 8 characters.</string>
+    <string name="encrypt_preparing">Making the key…</string>
+    <string name="encrypt_turn_on">Turn on encryption</string>
+    <string name="encrypt_resume_text">New backups will be encrypted again, with the same password and recovery key as before.</string>
+    <string name="encrypt_resume_confirm">Turn on</string>
+    <string name="encrypt_show_key">Show the recovery key</string>
+    <string name="encrypt_change_password">Change the password</string>
+    <string name="encrypt_new_password_text">At least 8 characters. Key files already on the drives keep opening with the old password, as nothing there is deleted.</string>
+    <string name="encrypt_turn_off">Turn off encryption</string>
+    <string name="encrypt_off_text">New backups will no longer be encrypted. The encrypted backups stay on the drive, and this phone can still open them.</string>
+    <string name="encrypt_off_confirm">Turn off</string>
+    <string name="msg_encryption_on">Encryption is on. The next backup starts a new, encrypted copy.</string>
+    <string name="msg_encryption_off">Encryption is off for new backups.</string>
+    <string name="msg_password_changed">Password changed. Each drive gets the new key file at its next backup.</string>
+    <string name="encrypted_readme">These backups are encrypted with age (https://age-encryption.org), a free and open format.\n\nTo open a file on a computer:\n1. Install the free tool age (or rage).\n2. In the \"Backup key\" folder, take the newest key file.\n3. Run, for example:\n   age -d -i \"Backup key/KEY FILE.age\" -o photo.jpg \"PHONE (encrypted)/Photos/2026/12/photo.jpg.age\"\n   It asks for the backup password.\n\nWithout the password: save the recovery key (the line that starts with AGE-SECRET-KEY-1) in a text file called key.txt, and use -i key.txt instead.\n\nA key file made before a password change still opens the backups with the password of that time.\n</string>
+</resources>
