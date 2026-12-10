@@ -7,6 +7,10 @@ workflow publishes the matching section as the GitHub Release notes.
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-10
+
+First release.
+
 ### Added
 - The folder lists (setup and Settings) say where each phone folder goes on the drive, for example "On the drive: Videos".
 - "Sort photos by year and month" (Settings and setup, on by default): turn it off to keep the phone's own folders (`DCIM/Camera`) on the drive. Files already copied stay where they are.
@@ -47,6 +51,7 @@ workflow publishes the matching section as the GitHub Release notes.
 - Drive rotation: a helper can add a second backup drive in the settings. Backups go to whichever of the two is plugged in, the main screen says which one ("Done · Drive B"), and after "Swap drives every 1, 2 or 4 weeks" it says "Time to swap drives: next time, back up to Drive A", so one copy can be kept away from home. The weekly reminder names the drive to use, and Past backups shows which drive each backup went to.
 - Opt-in encryption (helper settings, needs the helper PIN): "Encrypt backups" locks new backups with a password, in the standard age format that opens on any computer with the free `age` tool. Backing up never asks for the password. Switching it on shows a recovery key as text and QR code, which can be printed, and encryption starts only once the helper confirms it was kept. The password-locked key and a "How to open encrypted backups" note are put on each drive. Encrypted backups go to their own folder, and checks, browsing (with thumbnails), restore and free up space keep working. The password can be changed, and encryption turned off; nothing on the drive is deleted either way.
 - "Free up space on the phone" (helper settings, needs the helper PIN): lists the phone folders whose files are safely on the plugged-in drive (copied, checked, and unchanged since), and deletes the chosen ones from the phone after a clear confirmation. Just before each file is deleted, it and its copy on the drive are read again and compared; a file that changed or whose copy cannot be confirmed is kept. Nothing on the drive is ever changed.
+- Project scaffolded from the `android-compose` template.
 
 ### Changed
 - `make dev` (and its alias `make debug`) names the debug APK `<app>-<version>-<YYYYMMDDHHmm>.apk` in `dist/` and builds it with that version; `make slug` is now `make app-slug`.
@@ -137,10 +142,3 @@ workflow publishes the matching section as the GitHub Release notes.
 - Opening a large folder in "Add another folder" no longer freezes the screen; it shows "Looking…" while the list loads.
 - The "Add a rule" text box now has a label, so screen readers say what it is for.
 - If the phone's clock goes backwards while helper mode is on, helper mode now ends instead of staying open until the clock catches up.
-
-## [0.1.0] - 2026-12-02
-
-First release.
-
-### Added
-- Project scaffolded from the `android-compose` template.
