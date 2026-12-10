@@ -35,12 +35,30 @@ object CalmIcons {
         lineTo(5f, 13f); arcToRelative(2f, 2f, 0f, false, true, 2f, -2f); close()
         moveTo(8f, 11f); lineTo(8f, 7f); arcToRelative(4f, 4f, 0f, false, true, 4f, -4f)
     }
+    /** A gear: eight trapezoid teeth around a hub circle. */
     val Settings = icon("settings") {
+        val teeth = 8
+        val inner = 7.5f
+        val outer = 10f
+        val rootHalf = 14.0 // half width of a tooth at its root, in degrees
+        val tipHalf = 9.0 // half width at its tip
+        fun point(radius: Float, degrees: Double): Pair<Float, Float> {
+            val a = Math.toRadians(degrees)
+            return (12f + radius * Math.cos(a).toFloat()) to (12f + radius * Math.sin(a).toFloat())
+        }
+        for (i in 0 until teeth) {
+            val centre = i * 360.0 / teeth
+            val steps = listOf(
+                inner to centre - rootHalf, outer to centre - tipHalf,
+                outer to centre + tipHalf, inner to centre + rootHalf,
+            )
+            for ((j, s) in steps.withIndex()) {
+                val (x, y) = point(s.first, s.second)
+                if (i == 0 && j == 0) moveTo(x, y) else lineTo(x, y)
+            }
+        }
+        close()
         moveTo(12f, 9f); arcToRelative(3f, 3f, 0f, true, true, 0f, 6f); arcToRelative(3f, 3f, 0f, true, true, 0f, -6f); close()
-        moveTo(12f, 2f); lineTo(12f, 5f); moveTo(12f, 19f); lineTo(12f, 22f)
-        moveTo(2f, 12f); lineTo(5f, 12f); moveTo(19f, 12f); lineTo(22f, 12f)
-        moveTo(4.9f, 4.9f); lineTo(7f, 7f); moveTo(17f, 17f); lineTo(19.1f, 19.1f)
-        moveTo(4.9f, 19.1f); lineTo(7f, 17f); moveTo(17f, 7f); lineTo(19.1f, 4.9f)
     }
     val Back = icon("back", 2.5f) { moveTo(15f, 6f); lineTo(9f, 12f); lineTo(15f, 18f) }
     val Chevron = icon("chevron", 2.5f) { moveTo(9f, 6f); lineTo(15f, 12f); lineTo(9f, 18f) }

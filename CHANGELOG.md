@@ -12,6 +12,7 @@ workflow publishes the matching section as the GitHub Release notes.
 First release.
 
 ### Added
+- The Settings button on the main screen is a gear.
 - The folder lists (setup and Settings) say where each phone folder goes on the drive, for example "On the drive: Videos".
 - "Sort photos by year and month" (Settings and setup, on by default): turn it off to keep the phone's own folders (`DCIM/Camera`) on the drive. Files already copied stay where they are.
 - Setup's folder step can add other folders too ("Add a folder"), not only the suggested ones.
