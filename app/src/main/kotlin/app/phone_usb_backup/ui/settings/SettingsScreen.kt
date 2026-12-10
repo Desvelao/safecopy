@@ -167,6 +167,8 @@ fun SettingsScreen(onBack: () -> Unit, onFolders: () -> Unit, onDrives: () -> Un
             val folderCount = s.folders.size
             ValueRow(stringResource(R.string.settings_folders), pluralStringResource(R.plurals.folders_count, folderCount, folderCount), { guarded(AfterUnlock.FOLDERS) }, locked = !open)
             CardDivider()
+            SwitchRow(stringResource(R.string.settings_sort_photos), s.sortPhotosByDate, viewModel::setSortPhotos, subtitle = stringResource(if (s.sortPhotosByDate) R.string.settings_sort_photos_on else R.string.settings_sort_photos_off))
+            CardDivider()
             SwitchRow(stringResource(R.string.settings_contacts), s.saveContacts, { export(ExportKind.CONTACTS, it) }, subtitle = stringResource(R.string.settings_contacts_note))
             CardDivider()
             SwitchRow(stringResource(R.string.settings_calendar), s.saveCalendar, { export(ExportKind.CALENDAR, it) }, subtitle = stringResource(R.string.settings_calendar_note))

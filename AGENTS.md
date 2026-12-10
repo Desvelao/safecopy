@@ -31,7 +31,7 @@ make image-rebuild  # after Dockerfile changes (replaces the shared image)
 make check      # the standard check: unit tests and lint (and compiles the on-device tests)
 make android-test # on-device tests: Room migrations (DatabaseSchemaTest), accessibility; needs a device/emulator
 make age-interop  # encrypted files against the real `age` tool, both ways (after changes to core/crypto)
-make debug      # debug APK
+make dev        # debug APK in dist/ as <app>-<version>-<YYYYMMDDHHmm>.apk (make debug is an alias)
 make install    # needs a device/emulator
 make release    # needs signing (README)
 make release-check  # the release build's R8 and resource shrinking, no signing needed (CI runs it)
@@ -89,6 +89,8 @@ Drive format rules (never break them; later phases rely on them):
   X25519 recipient, `core/crypto`); the index stays plain TSV and keeps the phone file's checksum. Password-locked key
   files are `Backup key/key (yyyy-MM-dd) <fingerprint>.age`, never replaced; `How to open encrypted backups.txt` sits
   next to the phone folders. Keep files openable with the real `age` tool (`AgeInteropTest`, run both ways by `make age-interop`).
+- Photos from `DCIM`/`Pictures` go to `Photos/<yyyy>/<MM>/` while `Settings.sortPhotosByDate` is on (default); off, they keep
+  their phone path. Files already copied never move when it changes.
 - With drive rotation both drives carry their own marker and full backup; runs record their drive in `backup_run.driveId`.
 
 Keep domain logic in `core` and out of the UI. All randomness and time go through injected

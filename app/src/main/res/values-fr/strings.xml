@@ -249,6 +249,8 @@
     <string name="folder_music">Musique</string>
     <string name="folders_add">+ Ajouter un autre dossier</string>
     <string name="folders_private_note">Les discussions WhatsApp et les données privées des autres applications ne peuvent pas être sauvegardées. Leurs photos et vidéos, si.</string>
+    <string name="folders_on_drive">Sur la clé : %1$s</string>
+    <string name="folders_map_note">Chaque dossier est copié dans un dossier correspondant sur la clé. Rien sur la clé n’est jamais supprimé ni remplacé.</string>
     <string name="folders_skip">Toujours ignorer</string>
     <string name="folders_add_rule">+ Ajouter une règle</string>
     <string name="folders_remove_rule">Supprimer la règle %1$s</string>
@@ -384,6 +386,9 @@
     <string name="settings_contacts_note">Un fichier de contacts sur la clé à chaque sauvegarde</string>
     <string name="settings_calendar">Enregistrer l’agenda</string>
     <string name="settings_calendar_note">Un fichier d’agenda sur la clé à chaque sauvegarde</string>
+    <string name="settings_sort_photos">Trier les photos par année et par mois</string>
+    <string name="settings_sort_photos_on">Les photos vont dans Photos/2026/12 sur la clé, selon la date de chaque fichier</string>
+    <string name="settings_sort_photos_off">Les photos gardent leurs dossiers du téléphone sur la clé, par exemple DCIM/Camera</string>
     <string name="settings_contacts_refused">Le téléphone n’a pas autorisé la lecture des contacts. Autorisez-la dans les paramètres du téléphone, sous Autorisations.</string>
     <string name="settings_calendar_refused">Le téléphone n’a pas autorisé la lecture de l’agenda. Autorisez-la dans les paramètres du téléphone, sous Autorisations.</string>
     <string name="settings_open_phone_settings">Ouvrir les paramètres du téléphone</string>

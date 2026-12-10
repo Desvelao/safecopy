@@ -242,6 +242,8 @@
     <string name="folder_music">Música</string>
     <string name="folders_add">+ Añadir otra carpeta</string>
     <string name="folders_private_note">Los chats de WhatsApp y los datos privados de otras apps no se pueden copiar. Sus fotos y vídeos sí.</string>
+    <string name="folders_on_drive">En la memoria: %1$s</string>
+    <string name="folders_map_note">Cada carpeta se copia a una carpeta equivalente en la memoria. Nada de lo que hay en ella se borra ni se reemplaza.</string>
     <string name="folders_skip">Omitir siempre</string>
     <string name="folders_add_rule">+ Añadir regla</string>
     <string name="folders_remove_rule">Quitar la regla %1$s</string>
@@ -375,6 +377,9 @@
     <string name="settings_contacts_note">Un archivo de contactos en la memoria USB en cada copia</string>
     <string name="settings_calendar">Guardar calendario</string>
     <string name="settings_calendar_note">Un archivo de calendario en la memoria USB en cada copia</string>
+    <string name="settings_sort_photos">Ordenar las fotos por año y mes</string>
+    <string name="settings_sort_photos_on">Las fotos van a Photos/2026/12 en la memoria, según la fecha de cada archivo</string>
+    <string name="settings_sort_photos_off">Las fotos conservan sus carpetas del teléfono en la memoria, por ejemplo DCIM/Camera</string>
     <string name="settings_contacts_refused">El teléfono no permitió leer los contactos. Permítelo en los ajustes del teléfono, en Permisos.</string>
     <string name="settings_calendar_refused">El teléfono no permitió leer el calendario. Permítelo en los ajustes del teléfono, en Permisos.</string>
     <string name="settings_open_phone_settings">Abrir ajustes del teléfono</string>

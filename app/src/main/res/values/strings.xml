@@ -239,6 +239,8 @@
     <string name="folder_music">Music</string>
     <string name="folders_add">+ Add another folder</string>
     <string name="folders_private_note">WhatsApp chats and other apps\' private data cannot be backed up. Their photos and videos can.</string>
+    <string name="folders_on_drive">On the drive: %1$s</string>
+    <string name="folders_map_note">Each folder is copied to a matching folder on the drive. Nothing on the drive is ever deleted or replaced.</string>
     <string name="folders_skip">Always skip</string>
     <string name="folders_add_rule">+ Add rule</string>
     <string name="folders_remove_rule">Remove rule %1$s</string>
@@ -369,6 +371,9 @@
     <string name="settings_contacts_note">A contacts file on the drive at each backup</string>
     <string name="settings_calendar">Save calendar</string>
     <string name="settings_calendar_note">A calendar file on the drive at each backup</string>
+    <string name="settings_sort_photos">Sort photos by year and month</string>
+    <string name="settings_sort_photos_on">Photos go to Photos/2026/12 on the drive, by the date of each file</string>
+    <string name="settings_sort_photos_off">Photos keep their phone folders on the drive, for example DCIM/Camera</string>
     <string name="settings_contacts_refused">The phone did not allow reading the contacts. Allow it in the phone settings, under Permissions.</string>
     <string name="settings_calendar_refused">The phone did not allow reading the calendar. Allow it in the phone settings, under Permissions.</string>
     <string name="settings_open_phone_settings">Open phone settings</string>

@@ -8,13 +8,14 @@ import java.util.Locale
 
 /**
  * The folder layout on the drive, readable on any PC:
- * `PhoneBackup/<phone>/Photos/2026/12/…`, `Videos/…`, `Downloads/…`, `WhatsApp/…`, `WhatsApp Business/…`, `Other/…`,
+ * `PhoneBackup/<phone>/Photos/2026/12/…` (photos from `DCIM` and `Pictures`; with [sortPhotos] off they keep their
+ * phone folders, `DCIM/Camera/…`), `Videos/…`, `Downloads/…`, `WhatsApp/…`, `WhatsApp Business/…`, `Other/…`,
  * plus `index` and `logs/`.
  *
  * [base] is the `PhoneBackup` folder relative to the folder picked as the drive: Android 11+ does not let apps pick
  * the top of a drive, so the helper picks (or creates) the `PhoneBackup` folder itself and [base] is empty.
  */
-class DriveLayout(phoneName: String, val base: String = BASE, val encrypted: Boolean = false) {
+class DriveLayout(phoneName: String, val base: String = BASE, val encrypted: Boolean = false, val sortPhotos: Boolean = true) {
     /** Encrypted backups have their own folder, `<phone> (encrypted)`: the plain one is left as it is. */
     val phoneFolder: String = safeName(phoneName.ifBlank { "Phone" } + if (encrypted) ENCRYPTED_SUFFIX else "")
     val root: String = join(base, phoneFolder)
@@ -39,6 +40,17 @@ class DriveLayout(phoneName: String, val base: String = BASE, val encrypted: Boo
         return "$root/" + rel.split('/').joinToString("/") { safeName(it) }
     }
 
+    /**
+     * The folder on the drive (below the phone folder) that a backed-up phone [folder] ends up in, for showing it
+     * to the person: `Videos` for `Movies`, `Photos/<year>/<month>` for `DCIM` while [sortPhotos] is on. Uses the
+     * same rule as [targetFor], so what the screen says is what the backup does.
+     */
+    fun driveFolderFor(folder: String): String {
+        val path = folder.trim('/')
+        val rel = relativeTarget("$path/x") ?: return PHOTOS_BY_DATE
+        return rel.removeSuffix("/x")
+    }
+
     private fun relativeTarget(path: String): String? {
         WHATSAPP_ROOTS.firstOrNull { path.startsWith("$it/") }?.let { return "WhatsApp/" + path.removePrefix("$it/") }
         // A separate folder, so WhatsApp and WhatsApp Business files with the same name never clash.
@@ -46,7 +58,7 @@ class DriveLayout(phoneName: String, val base: String = BASE, val encrypted: Boo
         val first = path.substringBefore('/')
         val rest = path.substringAfter('/', "")
         return when (first) {
-            "DCIM", "Pictures" -> if (rest.isEmpty()) "Other/$path" else null
+            "DCIM", "Pictures" -> if (rest.isEmpty()) "Other/$path" else if (sortPhotos) null else path
             "Movies" -> "Videos/$rest"
             "Download" -> "Downloads/$rest"
             "Documents", "Music", "Recordings" -> path
@@ -56,6 +68,9 @@ class DriveLayout(phoneName: String, val base: String = BASE, val encrypted: Boo
 
     companion object {
         const val BASE = "PhoneBackup"
+
+        /** How the sorted photo folders are shown to the person (the real folders are `Photos/2026/12`). */
+        const val PHOTOS_BY_DATE = "Photos/<year>/<month>"
         const val MARKER_NAME = ".phone-backup-id"
         const val ENCRYPTED_SUFFIX = " (encrypted)"
         const val KEYS_FOLDER = "Backup key"

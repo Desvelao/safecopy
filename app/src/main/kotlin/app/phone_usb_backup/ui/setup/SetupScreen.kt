@@ -49,12 +49,16 @@ import app.phone_usb_backup.storage.openFileAccessSettings
 import app.phone_usb_backup.backup.BackupController
 import app.phone_usb_backup.backup.RegisterResult
 import app.phone_usb_backup.data.SettingsRepository
+import app.phone_usb_backup.ui.CalmCard
 import app.phone_usb_backup.ui.CalmScreen
+import app.phone_usb_backup.ui.SwitchRow
 import app.phone_usb_backup.ui.Notice
 import app.phone_usb_backup.ui.NoticeKind
 import app.phone_usb_backup.ui.OutlinePill
 import app.phone_usb_backup.ui.PrimaryPill
 import app.phone_usb_backup.ui.ScreenTitle
+import app.phone_usb_backup.ui.LinkText
+import app.phone_usb_backup.ui.folders.FolderBrowser
 import app.phone_usb_backup.ui.folders.FolderList
 import app.phone_usb_backup.ui.folders.FoldersViewModel
 import app.phone_usb_backup.ui.settings.rememberDrivePicker
@@ -104,8 +108,8 @@ class SetupViewModel @Inject constructor(
         }
     }
 
-    fun saveFolders(name: String, folders: List<String>, excludes: List<String>) = viewModelScope.launch {
-        repo.update(true) { it.copy(phoneName = name.trim().ifBlank { it.phoneName }, folders = folders, excludes = excludes) }
+    fun saveFolders(name: String, folders: List<String>, excludes: List<String>, sortPhotos: Boolean) = viewModelScope.launch {
+        repo.update(true) { it.copy(phoneName = name.trim().ifBlank { it.phoneName }, folders = folders, excludes = excludes, sortPhotosByDate = sortPhotos) }
     }
 
     /** What the person allowed in the contacts and calendar step. */
@@ -166,9 +170,11 @@ fun SetupScreen(viewModel: SetupViewModel = hiltViewModel()) {
             val ui by folders.ui.collectAsStateWithLifecycle()
             var name by rememberSaveable { mutableStateOf<String?>(null) }
             if (name == null) androidx.compose.runtime.LaunchedEffect(Unit) { name = viewModel.phoneName() }
+            var browsing by rememberSaveable { mutableStateOf(false) }
+            var sortPhotos by rememberSaveable { mutableStateOf(true) }
             CalmScreen(gap = 14.dp, bottom = {
                 PrimaryPill(stringResource(R.string.setup_folders_button), {
-                    viewModel.saveFolders(name.orEmpty(), ui.selected, ui.excludes)
+                    viewModel.saveFolders(name.orEmpty(), ui.selected, ui.excludes, sortPhotos)
                     next(SetupStep.PERSONAL)
                 }, height = 64.dp, enabled = ui.loaded && ui.selected.isNotEmpty())
             }) {
@@ -179,9 +185,18 @@ fun SetupScreen(viewModel: SetupViewModel = hiltViewModel()) {
                     name.orEmpty(), { name = it }, label = { Text(stringResource(R.string.setup_phone_name)) }, singleLine = true,
                     textStyle = MaterialTheme.typography.bodyLarge, modifier = Modifier.fillMaxWidth(),
                 )
-                FolderList(ui, folders::toggle)
+                FolderList(ui, folders::toggle, sortPhotos)
+                LinkText(stringResource(R.string.folders_add), { browsing = true })
+                CalmCard(outlined = true) {
+                    SwitchRow(
+                        stringResource(R.string.settings_sort_photos), sortPhotos, { sortPhotos = it },
+                        subtitle = stringResource(if (sortPhotos) R.string.settings_sort_photos_on else R.string.settings_sort_photos_off),
+                    )
+                }
+                Notice(NoticeKind.INFO, stringResource(R.string.folders_map_note))
                 Notice(NoticeKind.INFO, stringResource(R.string.folders_private_note))
             }
+            if (browsing) FolderBrowser(folders::subfolders, { folders.addFolder(it); browsing = false }, { browsing = false })
         }
         SetupStep.PERSONAL -> {
             // Each switch follows its own answer: allowing only the calendar saves only the calendar.

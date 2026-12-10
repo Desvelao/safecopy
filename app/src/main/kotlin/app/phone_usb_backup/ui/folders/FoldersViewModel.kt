@@ -26,6 +26,8 @@ data class FoldersUi(
     val rows: List<FolderRow> = emptyList(),
     val excludes: List<String> = emptyList(),
     val loaded: Boolean = false,
+    /** Photos go to year/month folders on the drive; shown next to each folder. */
+    val sortPhotos: Boolean = true,
     /** The folders and rules as loaded, to tell whether anything changed. */
     private val savedFolders: Set<String> = emptySet(),
     private val savedExcludes: List<String> = emptyList(),
@@ -57,7 +59,7 @@ class FoldersViewModel @Inject constructor(
                 val known = cats.flatMap { it.folders }.toSet()
                 cats + chosen.filter { it !in known }.sorted().map { FolderRow(listOf(it), null, true) }
             }
-            val loadedUi = FoldersUi(rows, s.excludes, loaded = true)
+            val loadedUi = FoldersUi(rows, s.excludes, loaded = true, sortPhotos = s.sortPhotosByDate)
             _ui.value = loadedUi.copy(savedFolders = loadedUi.selected.toSet(), savedExcludes = s.excludes)
             computeSizes()
         }

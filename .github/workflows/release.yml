@@ -126,8 +126,8 @@ jobs:
         env:
           FILE_NAME: ${{ steps.version.outputs.file_name }}
         run: |
-          # Same name source as `make dev`: APP_NAME from app.properties.
-          APP_SLUG="$(make -s slug)"
+          # The same prefix as the dev APKs: the slug of APP_NAME (environment, then app.properties).
+          APP_SLUG="$(make -s app-slug)"
           echo "artifact=${APP_SLUG}-${FILE_NAME}" >> "$GITHUB_OUTPUT"
           mkdir -p dist
           cp app/build/outputs/apk/release/app-release.apk "dist/${APP_SLUG}-${FILE_NAME}.apk"

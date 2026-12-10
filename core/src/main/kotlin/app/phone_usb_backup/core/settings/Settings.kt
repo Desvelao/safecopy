@@ -35,6 +35,8 @@ data class Settings(
     val speakWhenDone: Boolean = false,
     /** Read each copy back from the drive and compare it with the phone file. */
     val verifyCopies: Boolean = true,
+    /** Photos from DCIM and Pictures go to `Photos/<year>/<month>/` on the drive; off keeps their phone folders. */
+    val sortPhotosByDate: Boolean = true,
     /** Save the contacts (`.vcf`) and the calendar (`.ics`) to the drive at each backup. Off until chosen. */
     val saveContacts: Boolean = false,
     val saveCalendar: Boolean = false,
@@ -92,6 +94,7 @@ object SettingsCodec {
         put("highContrast", s.highContrast)
         put("speakWhenDone", s.speakWhenDone)
         put("verifyCopies", s.verifyCopies)
+        put("sortPhotosByDate", s.sortPhotosByDate)
         put("saveContacts", s.saveContacts)
         put("saveCalendar", s.saveCalendar)
         put("encrypt", s.encrypt)
@@ -139,6 +142,7 @@ object SettingsCodec {
             highContrast = single["highContrast"]?.toBooleanStrictOrNull() ?: d.highContrast,
             speakWhenDone = single["speakWhenDone"]?.toBooleanStrictOrNull() ?: d.speakWhenDone,
             verifyCopies = single["verifyCopies"]?.toBooleanStrictOrNull() ?: d.verifyCopies,
+            sortPhotosByDate = single["sortPhotosByDate"]?.toBooleanStrictOrNull() ?: d.sortPhotosByDate,
             saveContacts = single["saveContacts"]?.toBooleanStrictOrNull() ?: d.saveContacts,
             saveCalendar = single["saveCalendar"]?.toBooleanStrictOrNull() ?: d.saveCalendar,
             encrypt = single["encrypt"]?.toBooleanStrictOrNull() ?: d.encrypt,

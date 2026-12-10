@@ -63,6 +63,7 @@ class SettingsViewModel @Inject constructor(
 
     fun setLargeText(on: Boolean) = safe { it.copy(largeText = on) }
     fun setSound(on: Boolean) = safe { it.copy(soundWhenDone = on) }
+    fun setSortPhotos(on: Boolean) = safe { it.copy(sortPhotosByDate = on) }
     fun setSpeak(on: Boolean) = safe { it.copy(speakWhenDone = on) }
     fun setHighContrast(on: Boolean) = safe { it.copy(highContrast = on) }
     fun setTheme(mode: ThemeMode) = safe { it.copy(theme = mode) }

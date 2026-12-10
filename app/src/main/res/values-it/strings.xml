@@ -249,6 +249,8 @@
     <string name="folder_music">Musica</string>
     <string name="folders_add">+ Aggiungi un’altra cartella</string>
     <string name="folders_private_note">Le chat di WhatsApp e i dati privati delle altre app non possono essere salvati. Le loro foto e i loro video sì.</string>
+    <string name="folders_on_drive">Sulla chiavetta: %1$s</string>
+    <string name="folders_map_note">Ogni cartella viene copiata in una cartella corrispondente sulla chiavetta. Nulla sulla chiavetta viene mai eliminato o sostituito.</string>
     <string name="folders_skip">Salta sempre</string>
     <string name="folders_add_rule">+ Aggiungi una regola</string>
     <string name="folders_remove_rule">Rimuovi la regola %1$s</string>
@@ -384,6 +386,9 @@
     <string name="settings_contacts_note">Un file dei contatti sulla chiavetta a ogni backup</string>
     <string name="settings_calendar">Salva il calendario</string>
     <string name="settings_calendar_note">Un file del calendario sulla chiavetta a ogni backup</string>
+    <string name="settings_sort_photos">Ordina le foto per anno e mese</string>
+    <string name="settings_sort_photos_on">Le foto vanno in Photos/2026/12 sulla chiavetta, in base alla data di ogni file</string>
+    <string name="settings_sort_photos_off">Le foto mantengono le cartelle del telefono sulla chiavetta, ad esempio DCIM/Camera</string>
     <string name="settings_contacts_refused">Il telefono non ha permesso di leggere i contatti. Consentilo nelle impostazioni del telefono, alla voce Autorizzazioni.</string>
     <string name="settings_calendar_refused">Il telefono non ha permesso di leggere il calendario. Consentilo nelle impostazioni del telefono, alla voce Autorizzazioni.</string>
     <string name="settings_open_phone_settings">Apri le impostazioni del telefono</string>

@@ -21,6 +21,31 @@ class LayoutAndIndexTest {
     }
 
     @Test
+    fun photosKeepTheirPhoneFoldersWhenSortingIsOff() {
+        val plain = DriveLayout("Ana's Pixel", sortPhotos = false)
+        fun at(path: String) = plain.targetFor(SourceFile(path, 1, dec2026), ZoneOffset.UTC)
+        assertEquals("PhoneBackup/Ana's Pixel/DCIM/Camera/IMG_1.jpg", at("DCIM/Camera/IMG_1.jpg"))
+        assertEquals("PhoneBackup/Ana's Pixel/Pictures/Screenshots/s.png", at("Pictures/Screenshots/s.png"))
+        assertEquals("PhoneBackup/Ana's Pixel/Videos/a.mp4", at("Movies/a.mp4"))
+        assertEquals("PhoneBackup/Ana's Pixel/Other/MyPics/a.jpg", at("MyPics/a.jpg"))
+    }
+
+    @Test
+    fun driveFolderNamesMatchWhereFilesGo() {
+        assertEquals(DriveLayout.PHOTOS_BY_DATE, layout.driveFolderFor("DCIM"))
+        assertEquals("Videos", layout.driveFolderFor("Movies"))
+        assertEquals("Downloads", layout.driveFolderFor("Download"))
+        assertEquals("Music", layout.driveFolderFor("Music"))
+        assertEquals("WhatsApp", layout.driveFolderFor("Android/media/com.whatsapp/WhatsApp/Media"))
+        assertEquals("WhatsApp Business", layout.driveFolderFor("WhatsApp Business/Media"))
+        assertEquals("Other/Notes/Family", layout.driveFolderFor("Notes/Family"))
+        assertEquals("DCIM", DriveLayout("P", sortPhotos = false).driveFolderFor("DCIM"))
+        for (f in listOf("Movies", "Download", "Documents", "Notes/Family")) {
+            assertTrue(target("$f/a.txt").startsWith("PhoneBackup/Ana's Pixel/" + layout.driveFolderFor(f) + "/"))
+        }
+    }
+
+    @Test
     fun drivePathsUseAsciiDigitsWhateverThePhoneLanguage() {
         val saved = java.util.Locale.getDefault()
         try {

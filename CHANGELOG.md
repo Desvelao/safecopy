@@ -8,6 +8,9 @@ workflow publishes the matching section as the GitHub Release notes.
 ## [Unreleased]
 
 ### Added
+- The folder lists (setup and Settings) say where each phone folder goes on the drive, for example "On the drive: Videos".
+- "Sort photos by year and month" (Settings and setup, on by default): turn it off to keep the phone's own folders (`DCIM/Camera`) on the drive. Files already copied stay where they are.
+- Setup's folder step can add other folders too ("Add a folder"), not only the suggested ones.
 - Setup has a "Back" link on steps 2 to 6, and the phone's Back gesture goes to the previous step instead of closing the app and starting setup over.
 - Settings warns "Notifications are off" when reminders are on but the phone does not let the app show notifications, with a button that opens the app's notification settings.
 - Released under the MIT license.
@@ -46,6 +49,7 @@ workflow publishes the matching section as the GitHub Release notes.
 - "Free up space on the phone" (helper settings, needs the helper PIN): lists the phone folders whose files are safely on the plugged-in drive (copied, checked, and unchanged since), and deletes the chosen ones from the phone after a clear confirmation. Just before each file is deleted, it and its copy on the drive are read again and compared; a file that changed or whose copy cannot be confirmed is kept. Nothing on the drive is ever changed.
 
 ### Changed
+- `make dev` (and its alias `make debug`) names the debug APK `<app>-<version>-<YYYYMMDDHHmm>.apk` in `dist/` and builds it with that version; `make slug` is now `make app-slug`.
 - Text size in Settings uses two large equal buttons under its name (the app's standard for short choices), with a border and bold text on the chosen one.
 - The encryption menu and the second-drive menu show plain action buttons instead of unselected round choice marks, and screen readers announce them as buttons.
 - When a backup or check ends with a problem while the app is closed (stopped, failed, files left out, damaged copies), the notification now makes a sound in a new "Backup results that need you" channel; good results stay quiet.

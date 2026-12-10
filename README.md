@@ -7,6 +7,16 @@ and non-tech users. A helper sets it up once; after that the person plugs in the
 waits for the green tick. Native Kotlin, Jetpack Compose, Material 3. Everything builds inside Docker; nothing but
 Docker (and `make`) is needed on the host.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/setup-welcome.png" width="160" alt="Welcome screen of the setup">
+  <img src="docs/screenshots/setup-access.png" width="160" alt="Setup step: allow access to the files">
+  <img src="docs/screenshots/setup-drive.png" width="160" alt="Setup step: choose the USB drive">
+  <img src="docs/screenshots/setup-folders.png" width="160" alt="Setup step: what to back up">
+  <img src="docs/screenshots/home.png" width="160" alt="Main screen with the Back up now button">
+</p>
+
 ## What it does
 
 - **One button.** The main screen shows how fresh the last backup is, three steps (plug in, press, wait) and the
@@ -24,7 +34,7 @@ Docker (and `make`) is needed on the host.
   PhoneBackup/
     .phone-backup-id            which drive this is
     <phone name>/
-      Photos/2026/12/…          DCIM and Pictures, by month
+      Photos/2026/12/…          DCIM and Pictures, by month (optional: off keeps DCIM/Camera…)
       Videos/  Downloads/  Documents/  Music/  Recordings/  WhatsApp/  WhatsApp Business/  Other/
       Contacts/contacts (2026-12-02).vcf    when "Save contacts" is on (a new file only when something changed)
       Calendar/calendar (2026-12-02).ics    when "Save calendar" is on
@@ -71,7 +81,7 @@ can.
 make check      # unit tests and lint
 make android-test  # on-device tests (database upgrades, accessibility): needs a device or emulator
 make age-interop  # encrypted files against the real `age` tool (an image built before it needs `make image-rebuild`)
-make debug      # debug APK (make dev also copies it to dist/ with a timestamp)
+make dev        # debug APK in dist/ as <app>-<version>-<YYYYMMDDHHmm>.apk (make debug is an alias)
 make install    # install on a device/emulator
 make emulator-usb  # give a running emulator a FAT32 "USB drive" to back up to
 make release    # signed APK and AAB (needs signing, see below)

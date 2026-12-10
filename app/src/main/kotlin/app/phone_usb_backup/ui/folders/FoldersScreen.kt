@@ -87,8 +87,9 @@ fun categoryLabel(cat: FolderCategory?, folder: String): String = when (cat) {
 
 /** The checkbox list of folders; also used by first-run setup. */
 @Composable
-fun FolderList(ui: FoldersUi, onToggle: (FolderRow) -> Unit) {
+fun FolderList(ui: FoldersUi, onToggle: (FolderRow) -> Unit, sortPhotos: Boolean = ui.sortPhotos) {
     val c = LocalCalm.current
+    val layout = DriveLayout("", sortPhotos = sortPhotos)
     CalmCard {
         ui.rows.forEachIndexed { i, row ->
             if (i > 0) CardDivider()
@@ -104,6 +105,9 @@ fun FolderList(ui: FoldersUi, onToggle: (FolderRow) -> Unit) {
                     if (row.category != null) {
                         row.folders.forEach { Text(it, style = MaterialTheme.typography.bodySmall, color = c.textSecondary) }
                     }
+                    // Where it goes on the drive: written out, so it does not rely on colour or position.
+                    val onDrive = layout.driveFolderFor(row.folders.first())
+                    Text(stringResource(R.string.folders_on_drive, onDrive), style = MaterialTheme.typography.bodySmall, color = c.textSecondary)
                 }
                 Text(row.bytes?.let { size(it) } ?: "…", style = MaterialTheme.typography.bodySmall, color = c.textSecondary)
             }
@@ -142,6 +146,7 @@ fun FoldersScreen(onBack: () -> Unit, viewModel: FoldersViewModel = hiltViewMode
         FolderList(ui, viewModel::toggle)
         if (ui.loaded && ui.selected.isEmpty()) Notice(NoticeKind.WARN, stringResource(R.string.folders_none_selected))
         LinkText(stringResource(R.string.folders_add), { browsing = true })
+        Notice(NoticeKind.INFO, stringResource(R.string.folders_map_note))
         Notice(NoticeKind.INFO, stringResource(R.string.folders_private_note))
         Text(stringResource(R.string.folders_skip), style = MaterialTheme.typography.titleMedium)
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -216,7 +221,7 @@ fun FoldersScreen(onBack: () -> Unit, viewModel: FoldersViewModel = hiltViewMode
 
 /** A small browser of shared storage: open folders, then choose one. */
 @Composable
-private fun FolderBrowser(list: (String) -> List<String>, onChoose: (String) -> Unit, onDismiss: () -> Unit) {
+internal fun FolderBrowser(list: (String) -> List<String>, onChoose: (String) -> Unit, onDismiss: () -> Unit) {
     var path by rememberSaveable { mutableStateOf("") }
     // Listing a big folder can take a while on a slow phone: never on the main thread.
     val children by produceState<List<String>?>(null, path) { value = null; value = withContext(Dispatchers.IO) { list(path) } }
@@ -271,7 +276,8 @@ private fun FolderListPreview(@PreviewParameter(PreviewVariants::class) variant:
                 ),
                 loaded = true,
             ),
-        ) {}
+            onToggle = {},
+        )
     }
 }
 

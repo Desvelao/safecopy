@@ -237,6 +237,8 @@
     <string name="folder_music">Musik</string>
     <string name="folders_add">+ Weiteren Ordner hinzufügen</string>
     <string name="folders_private_note">WhatsApp-Chats und private Daten anderer Apps können nicht gesichert werden. Ihre Fotos und Videos schon.</string>
+    <string name="folders_on_drive">Auf dem Stick: %1$s</string>
+    <string name="folders_map_note">Jeder Ordner wird in einen passenden Ordner auf dem Stick kopiert. Nichts auf dem Stick wird gelöscht oder ersetzt.</string>
     <string name="folders_skip">Immer überspringen</string>
     <string name="folders_add_rule">+ Regel hinzufügen</string>
     <string name="folders_remove_rule">Regel %1$s entfernen</string>
@@ -367,6 +369,9 @@
     <string name="settings_contacts_note">Eine Kontaktdatei auf dem Stick bei jeder Sicherung</string>
     <string name="settings_calendar">Kalender speichern</string>
     <string name="settings_calendar_note">Eine Kalenderdatei auf dem Stick bei jeder Sicherung</string>
+    <string name="settings_sort_photos">Fotos nach Jahr und Monat sortieren</string>
+    <string name="settings_sort_photos_on">Fotos landen auf dem Stick in Photos/2026/12, nach dem Datum jeder Datei</string>
+    <string name="settings_sort_photos_off">Fotos behalten auf dem Stick ihre Ordner vom Telefon, zum Beispiel DCIM/Camera</string>
     <string name="settings_contacts_refused">Das Telefon hat das Lesen der Kontakte nicht erlaubt. Erlauben Sie es in den Telefoneinstellungen unter Berechtigungen.</string>
     <string name="settings_calendar_refused">Das Telefon hat das Lesen des Kalenders nicht erlaubt. Erlauben Sie es in den Telefoneinstellungen unter Berechtigungen.</string>
     <string name="settings_open_phone_settings">Telefoneinstellungen öffnen</string>

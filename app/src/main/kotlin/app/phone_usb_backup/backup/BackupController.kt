@@ -192,7 +192,7 @@ class BackupController @Inject constructor(
     private fun activeUri(settings: Settings): Uri? = (activeDrive(settings)?.uri ?: settings.driveUri)?.let(Uri::parse)
 
     /** The layout for the picked folder: see [DriveLayout.baseFor]. */
-    fun layout(settings: Settings): DriveLayout = DriveLayout(settings.phoneName, base(activeUri(settings)), encrypted = settings.encrypt)
+    fun layout(settings: Settings): DriveLayout = DriveLayout(settings.phoneName, base(activeUri(settings)), encrypted = settings.encrypt, sortPhotos = settings.sortPhotosByDate)
 
     private fun base(uri: Uri?): String =
         DriveLayout.baseFor(uri?.let { runCatching { DocumentsContract.getTreeDocumentId(it).substringAfter(':', "") }.getOrNull() }.orEmpty())
